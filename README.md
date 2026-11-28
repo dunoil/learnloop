@@ -87,7 +87,7 @@ Measured from a real run of `src/train_model.py` (see `model/metrics.json` and t
 
 Live dashboard: https://dunoil.github.io/learnloop/ (verified returning HTTP 200 on 28 Nov 2026).
 
-Deployment: in the GitHub repository, Settings, then Pages, source set to deploy from the `main` branch and the `/app` folder.
+Deployment: the live dashboard is published from the `gh-pages` branch of the repo (the app contents at the branch root), at https://dunoil.github.io/learnloop/. The GitHub Pages API only accepts `/` or `/docs` as a source path, so publishing from `main` with source `/app` is not possible; the `gh-pages` branch is the deployment route. Refresh that branch from `app/` whenever the dashboard changes.
 
 ## Data sources summary
 

@@ -10,16 +10,24 @@ The problem is not only scarcity. It is also waste and misallocation: buying dup
 
 ## Evidence
 
-All figures cited in this proposal come from `data/SOURCES.md`, which lists each source, its origin, its licence, and the date it was accessed.
+All figures cited in this proposal come from `data/SOURCES.md`, which lists each source, its origin, its licence, and the date it was accessed. Data source: World Bank World Development Indicators (education series compiled from UNESCO Institute for Statistics data), retrieved 28 Nov 2026. Full table: `data/DATA-SUMMARY.md`.
 
-TODO: Add the evidence figures here once the data track has collected and verified them. Each figure must cite its source file and the exact value in `data/SOURCES.md`. No figure is stated here until it is verified.
+| Indicator (latest value, with year) | Nigeria | Ghana | Sub-Saharan Africa |
+|---|---|---|---|
+| Lower secondary completion | 44.23% (2010) | 85.11% (2024) | 44.36% (2023) |
+| Primary completion | 70.16% (2010) | 97.50% (2024) | 68.91% (2024) |
+| Primary enrolment, gross | 89.59% (2023) | 100.97% (2024) | 97.10% (2024) |
+| Secondary enrolment, gross | 46.89% (2023) | 75.72% (2024) | 45.91% (2024) |
+| Children out of school, primary | 24.32% (2023) | 4.77% (2024) | No data |
+| Pupil-teacher ratio, primary | 37.55 (2010) | 26.99 (2019) | 37.36 (2018) |
+| Trained teachers, primary | 62.18% (2018) | 89.33% (2024) | 68.82% (2022) |
+| Government education spending, % of GDP | 0.32% (2023) | 2.91% (2022) | 3.26% (2023) |
+| Government education spending, % of government expenditure | 2.98% (2024) | 13.18% (2022) | 15.38% (2024) |
+| Youth literacy | 81.36% (2024) | 91.51% (2021) | 78.98% (2024) |
 
-Planned evidence to collect:
+Three facts shape the solution. First, Nigeria reports only 44.23% lower secondary completion and has reported no value since 2010, while 24.32% of primary-age children were out of school in 2023, so the resource gap is large and the data gap is real. Second, Nigeria spends only 0.32% of GDP on education (2023) against 3.26% for the region, so the binding constraint is using a small budget well, not only spending more. Third, Ghana shows the same indicators can move: 85.11% lower secondary completion and 97.50% primary completion in 2024, with 89.33% of primary teachers trained. The gap between the two focus countries is the opportunity LearnLoop targets: reallocation of existing resources toward the measured gaps.
 
-- Resource availability and shortage in schools in Nigeria and Ghana.
-- Textbook and device sharing, reuse, and loss rates where published data exists.
-- Cost and budget pressure on school resource purchasing where published data exists.
-- Any gaps in the published data, stated plainly where no reliable figure exists.
+Data gaps are stated plainly. Nigeria has no reported secondary net enrolment, no expenditure per student, and no lower secondary out-of-school rate for 2010 to 2024. Several series are stale (Nigeria pupil-teacher ratios stop in 2010, Ghana pupil-teacher ratios stop in 2019). No figure in this proposal is estimated or filled; every value above is the latest non-null value returned by the World Bank API.
 
 ## Solution
 
@@ -35,15 +43,13 @@ LearnLoop does not ask schools to buy new systems or hardware. It works with the
 
 ## How LearnLoop works
 
-TODO: Fill in the end to end flow once the data, model, and dashboard tracks have agreed the data schema.
+End to end flow, as built:
 
-Planned flow:
-
-1. A school records its resources and recent use.
-2. The data is cleaned and standardised into the shared schema in `data/processed/`.
-3. The model estimates demand per subject and class, and compares it with available stock.
-4. The dashboard shows surplus, shortage, and recommended actions, with the underlying numbers visible for checking.
-5. The school acts on the recommendations, updates the records, and the picture improves over time.
+1. Data is fetched from the World Bank API by `fetch_data.py` (no key, free) and stored untouched in `data/raw/`, then cleaned into the tidy panel in `data/processed/` and the modelling panel `data/model_dataset.csv` (120 country-years with a non-missing target).
+2. `src/train_model.py` trains the completion model (RandomForestRegressor, 300 trees, test R2 0.8960) and writes `model/learnloop_model.joblib` and `model/metrics.json`.
+3. `src/generate_outputs.py` derives, for each of the 13 countries and the regional aggregate, a predicted completion rate, a risk score (100 minus predicted completion), an efficiency score (outcome per unit of spending, log scaled against peers), and rule-based reallocation recommendations triggered when a latest indicator sits on the weak side of the SSA median. It writes `app/data/model_outputs.json`, the single source of truth for the dashboard.
+4. The dashboard (`app/`) loads that file and shows, per country, KPI cards, three charts, the recommendation list, the impact estimates, and the model panel with metrics, method, assumptions, and limitations.
+5. A school or district acts on the recommendations (share, reuse, repair, reallocate, buy only what is missing), updates its records, and the next data refresh shows the change in the same views. School-level records are the planned next data layer; the current build works on the published country panel.
 
 ## Model approach
 
@@ -55,31 +61,22 @@ Planned flow:
 
 ## Dashboard
 
-TODO: Fill in once the dashboard track has built the first version.
+Live at https://dunoil.github.io/learnloop/ (GitHub Pages, free static hosting), and runnable locally by opening `app/index.html` or serving `app/` with any static server. The dashboard is a static HTML, CSS, and JavaScript app with no build step, no backend, and no paid service, so it works on low bandwidth and can be opened from a file.
 
-Planned content for this section:
-
-- Who uses the dashboard, and what decision each view supports.
-- The main views: overview, surplus and shortage, recommendations, and school level detail.
-- How the dashboard loads data from `app/data/`, and how often that data is refreshed.
-- Accessibility and low bandwidth notes, including that the dashboard must work as a static site with no paid service.
+Who uses it and what each view supports: a school leader or district officer picks a country and sees, on one page, where that system stands and what to do next. The main views are: a country selector (Nigeria and Ghana first as focus countries, then the 10 comparators and the regional benchmark); 10 KPI cards (completion, enrolment, out-of-school, pupil-teacher ratios, spending, risk score and band, efficiency score); three hand-rolled SVG charts (countries ranked by predicted completion, completion versus government spending share, selected country versus the Sub-Saharan Africa benchmark); a recommendations panel (area, action, basis value versus the SSA median, expected effect); an impact panel (money, textbooks, learners, CO2, each labelled ESTIMATE); and a model panel (algorithm, features, train and test metrics, method, assumptions, limitations). Every number on screen comes from `app/data/model_outputs.json`; missing indicators render as "No data" rather than a guessed value, and model predictions are labelled as estimates where they are extrapolations. Data loads over HTTP and falls back to an embedded copy for file access. Source and retrieval date (World Bank API, 28 Nov 2026) are shown in the footer.
 
 ## Impact method
 
-Impact is measured as described in `IMPACT.md`. In short: we measure changes in resource use that can be traced to LearnLoop recommendations, using the formulas in `IMPACT.md` once the model exists. We report evidence and estimates separately, and we state every assumption in plain language.
+Impact is measured as described in `IMPACT.md`. In short: we measure changes in resource use that can be traced to LearnLoop recommendations, using the formulas in `IMPACT.md`. We report evidence and estimates separately, and we state every assumption in plain language.
 
-TODO: Add the headline impact figures here once they are calculated from real model outputs using the method in `IMPACT.md`. No impact figure is stated until it is calculated.
+Headline impact figures (scenario estimates, not measured outcomes, from `app/data/model_outputs.json`, method and assumptions in `IMPACT.md`): if reallocation through reuse, sharing, and repair avoids 10% of learning materials spending, Nigeria saves an estimated USD 15,551,036, 3,110,207 textbooks not reprinted, 3,110,207 learners reached, and 7,775,518 kg of CO2 avoided; Ghana saves an estimated USD 21,507,756, 4,301,551 textbooks, 4,301,551 learners, and 10,753,878 kg of CO2 avoided. Combined, the two focus countries save an estimated USD 37,058,792 and 7,411,758 textbooks. These figures are estimates under stated assumptions (10% of education spending on learning materials, 10% of that avoidable, USD 5.00 per textbook, one learner per reused textbook, 2.5 kg CO2 per textbook not printed). Change any assumption and the estimate changes with it. No impact figure is claimed for the other countries: impact is estimated only for the two focus countries.
 
 ## Scalability
 
-TODO: Fill in once the data schema and dashboard are built.
-
-Planned points:
-
-- How a new school onboards, and what data it needs to start.
-- How the same approach extends from one school to a district, and from Nigeria and Ghana to other countries in Sub-Saharan Africa.
-- What stays free: the dashboard is a static site, the model runs on open tooling, and no paid service is required to run the core product.
-- What would need to change for a larger deployment, stated honestly.
+- A new school onboards by recording what it already has (resources by type, subject, class, location, condition, use) in the shared schema in `data/processed/`; no new system or hardware purchase is needed, and the dashboard is a static site.
+- The same approach extends from one school to a district by aggregating the same records, and from Nigeria and Ghana to the other countries in the panel, because the model already covers 12 countries plus the regional benchmark on one shared schema, and the dashboard already renders any country in `model_outputs.json`.
+- What stays free: the dashboard is a static site on GitHub Pages, the model runs on open tooling (Python, pandas, scikit-learn), the data comes from the free World Bank API, and no paid service is required to run the core product.
+- What would need to change for a larger deployment, stated honestly: school-level records would replace the country panel as the modelling grain, which needs a data collection partnership with schools and districts; the Nigeria prediction needs fresh completion data, because the current value is an extrapolation from a single 2010 row; and a pilot with real schools is needed before any impact figure can be called measured rather than estimated.
 
 ## Risks and limits
 
@@ -93,4 +90,6 @@ Planned points:
 
 Team 343, 10Alytics Global Hackathon 2026.
 
-TODO: Add team member names, roles, and responsibilities once confirmed.
+- Novia Idawati (team lead): overall software build, integration, schedule, submission.
+- Metro Smash (Ajiboye Toluwalase): model, data, and technical build.
+- Anthony Ngmen-Maalo Dabortah: visuals, UI, and presentation deck.
