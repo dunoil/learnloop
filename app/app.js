@@ -246,7 +246,7 @@
       (govShare ? " (" + fmt(govShare.value, 2) + "% of gov. expenditure, " + govShare.year + ")" : ""));
     html += '<article class="kpi kpi-risk-' + esc(riskCls) + '"><p class="kpi-label">Risk score and band</p>' +
       '<p class="kpi-value">' + riskHtml + '</p><p class="kpi-sub">Risk of completion stalling without reallocation. Higher is riskier.</p></article>';
-    html += kpiCard("Efficiency score", esc(fmt(c.efficiency_score, 0) + " / 100"), "Resource use efficiency. Higher is more efficient.");
+    html += kpiCard("Efficiency score", esc(fmt(c.efficiency_score, 0) + " / 100"), "Spending efficiency only. Read it with the risk score, never alone.");
     el("kpi-grid").innerHTML = html;
 
     el("country-note").textContent = c.prediction_note || "";
