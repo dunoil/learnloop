@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LearnLoop: an AI learning resource optimizer for schools in Sub-Saharan Africa. Team 343, 10Alytics Global Hackathon 2026.">
+  <meta name="description" content="LearnLoop: an AI learning resource optimizer for education planners in Sub-Saharan Africa. Team 343, 10Alytics Global Hackathon 2026.">
   <title>LearnLoop Dashboard - Team 343</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314532d'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Arial'%3EL%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
@@ -14,7 +14,7 @@
       <div>
         <p class="eyebrow">10Alytics Global Hackathon 2026 - Team 343</p>
         <h1>LearnLoop</h1>
-        <p class="tagline">An AI learning resource optimizer for schools in Sub-Saharan Africa. Spend smarter, reach every learner.</p>
+        <p class="tagline">An AI learning resource optimizer for education planners in Sub-Saharan Africa. Spend smarter, reach every learner.</p>
       </div>
       <div class="header-badges">
         <span class="badge badge-sdg">SDG 12: Responsible Consumption and Production</span>
@@ -46,13 +46,13 @@
       <h2 id="charts-heading">How countries compare</h2>
       <div class="chart-grid">
         <article class="card">
-          <h3>Predicted lower secondary completion, ranked</h3>
-          <p class="muted">Predicted completion rate (%) for every country in the data. The selected country is highlighted.</p>
-          <div id="chart-ranking" class="chart" role="img" aria-label="Bar chart ranking countries by predicted completion"></div>
+          <h3>Lower secondary completion, latest estimate, ranked</h3>
+          <p class="muted">Latest estimate (%) for every country in the data. An asterisk (*) marks a measured value, not a model prediction. The selected country is highlighted.</p>
+          <div id="chart-ranking" class="chart" role="img" aria-label="Bar chart ranking countries by lower secondary completion"></div>
         </article>
         <article class="card">
           <h3>Completion vs government spending share</h3>
-          <p class="muted">Each dot is a country. Horizontal axis: government education spending as % of government expenditure. Vertical axis: predicted lower secondary completion (%).</p>
+          <p class="muted">Each dot is a country. Horizontal axis: government education spending as % of government expenditure. Vertical axis: lower secondary completion, latest estimate (%). Labels are shown for the selected country and the two focus countries only; hover any dot for its name and values.</p>
           <div id="chart-scatter" class="chart" role="img" aria-label="Scatter chart of completion against government spending share"></div>
         </article>
         <article class="card chart-wide">
@@ -74,6 +74,8 @@
           <tbody></tbody>
         </table>
       </div>
+      <p class="muted">Gross completion and enrolment rates can exceed 100% because they include over-age learners.</p>
+      <p id="gdp-footnote" class="muted" hidden>* Nigeria: GDP per capita fell sharply in 2024 (USD 1,084.16, from USD 2,138.76 in 2023) after the naira devaluation. The 2024 value is a post-devaluation outlier; impact estimates use the 2023 value.</p>
     </section>
 
     <div class="two-col">

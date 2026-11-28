@@ -111,8 +111,8 @@ a:focus, select:focus { outline: 3px solid var(--focus); outline-offset: 2px; }
 }
 .chart-grid > *, .two-col > * { min-width: 0; }
 .chart-wide { grid-column: 1 / -1; }
-.chart { width: 100%; overflow-x: auto; }
-.chart svg { display: block; max-width: 100%; height: auto; }
+.chart { width: 100%; min-width: 0; overflow-x: hidden; }
+.chart svg { display: block; width: 100%; max-width: 100%; height: auto; }
 .chart text { font-family: inherit; }
 .bar-label { font-size: 12px; fill: var(--ink); }
 .axis-label { font-size: 11px; fill: var(--muted); }
@@ -135,9 +135,9 @@ tbody tr:last-child td { border-bottom: none; }
 .chip-list { list-style: none; padding: 0; margin: 0.4rem 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .chip-list li { background: var(--green-50); border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.7rem; font-size: 0.85rem; }
 .model-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1rem; }
-.model-stat { background: var(--green-50); border-radius: 0.5rem; padding: 0.6rem 0.8rem; }
+.model-stat { background: var(--green-50); border-radius: 0.5rem; padding: 0.6rem 0.8rem; min-width: 0; overflow-wrap: anywhere; }
 .model-stat .kpi-label { font-size: 0.85rem; color: var(--muted); margin: 0; }
-.model-stat .kpi-value { font-size: 1.25rem; font-weight: 700; color: var(--green-900); margin: 0.1rem 0; }
+.model-stat .kpi-value { font-size: 1.1rem; font-weight: 700; color: var(--green-900); margin: 0.1rem 0; overflow-wrap: anywhere; word-break: break-word; white-space: normal; }
 
 .site-footer { background: var(--green-900); color: #e7f5ec; margin-top: 2rem; padding: 1.5rem 0 2rem; font-size: 0.92rem; }
 .site-footer a { color: #bbf7d0; }
@@ -149,6 +149,6 @@ tbody tr:last-child td { border-bottom: none; }
   .chart-grid, .two-col { grid-template-columns: 1fr; }
   .controls select { min-width: 0; width: 100%; }
   .header-badges { align-items: stretch; }
-  /* Keep chart text readable: scroll the chart instead of shrinking it. */
-  .chart svg { min-width: 520px; }
+  /* Charts shrink to the viewport: no fixed minimum width, no sideways scroll. */
+  .chart svg { width: 100%; min-width: 0; }
 }

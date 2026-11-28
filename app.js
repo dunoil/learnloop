@@ -93,30 +93,35 @@
   function renderRanking() {
     var host = el("chart-ranking");
     host.innerHTML = "";
-    var list = (state.data.countries || []).slice().sort(function (a, b) {
+    // SSF is a regional benchmark, not a country: it never appears here.
+    var list = (state.data.countries || []).filter(function (c) {
+      return c.iso3 !== "SSF";
+    }).sort(function (a, b) {
       return (b.predicted_completion || 0) - (a.predicted_completion || 0);
     });
     if (!list.length) { host.textContent = "No data."; return; }
-    var W = 520, rowH = 34, top = 8, labelW = 90, maxV = 100;
-    var H = top + list.length * rowH + 24;
+    var W = 560, rowH = 34, top = 8, labelW = 150, maxV = 100;
+    var H = top + list.length * rowH + 40;
     var svg = svgEl("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", role: "img" });
     list.forEach(function (c, i) {
       var y = top + i * rowH;
       var v = isNum(c.predicted_completion) ? c.predicted_completion : 0;
       var bw = Math.max(2, (v / maxV) * (W - labelW - 70));
       var sel = c.iso3 === state.selectedIso3;
+      var measured = isNum(c.actual_completion);
       svg.appendChild(svgText(0, y + 17, c.country + " (" + c.iso3 + ")", "bar-label"));
       svg.appendChild(svgEl("rect", {
         x: labelW, y: y + 4, width: bw, height: 18, rx: 3,
         fill: sel ? "#15803d" : "#86c79b"
       }));
-      svg.appendChild(svgText(labelW + bw + 6, y + 17, isNum(c.predicted_completion) ? fmt(c.predicted_completion, 1) + "%" : "No data", "bar-label"));
+      svg.appendChild(svgText(labelW + bw + 6, y + 17, isNum(c.predicted_completion) ? fmt(c.predicted_completion, 1) + "%" + (measured ? "*" : "") : "No data", "bar-label"));
       if (sel) {
         svg.appendChild(svgText(W - 4, y + 17, "selected", "axis-label", "end"));
       }
     });
-    svg.appendChild(svgText(labelW, H - 6, "0%", "axis-label"));
-    svg.appendChild(svgText(W - 70, H - 6, "100% (predicted completion)", "axis-label", "end"));
+    svg.appendChild(svgText(labelW, H - 22, "0%", "axis-label"));
+    svg.appendChild(svgText(W - 70, H - 22, "100%", "axis-label", "end"));
+    svg.appendChild(svgText(0, H - 6, "* measured value, not a model prediction.", "axis-label"));
     host.appendChild(svg);
   }
 
@@ -124,8 +129,9 @@
   function renderScatter() {
     var host = el("chart-scatter");
     host.innerHTML = "";
+    // SSF is a regional benchmark, not a country: it never appears here.
     var list = (state.data.countries || []).filter(function (c) {
-      return isNum(c.predicted_completion) && ind(c, "gov_exp_pct_gov_exp");
+      return c.iso3 !== "SSF" && isNum(c.predicted_completion) && ind(c, "gov_exp_pct_gov_exp");
     });
     if (!list.length) { host.textContent = "No data: no country has both a prediction and a spending share."; return; }
     var W = 520, H = 340, padL = 44, padR = 16, padT = 34, padB = 40;
@@ -144,16 +150,28 @@
     });
     svg.appendChild(svgText((W - padR) / 2 + padL / 2, H - 6, "Gov. education spending, % of gov. expenditure", "axis-label", "middle"));
     svg.appendChild(svgText(padL, 14, "Predicted completion (%)", "axis-label"));
-    list.forEach(function (c) {
+    list.forEach(function (c, idx) {
       var sel = c.iso3 === state.selectedIso3;
       var cx = X(ind(c, "gov_exp_pct_gov_exp").value);
       var cy = Y(c.predicted_completion);
-      svg.appendChild(svgEl("circle", {
+      var dot = svgEl("circle", {
         cx: cx, cy: cy, r: sel ? 9 : 7,
         fill: sel ? "#15803d" : "#16a34a",
         stroke: sel ? "#14532d" : "#ffffff", "stroke-width": sel ? 3 : 1.5
-      }));
-      svg.appendChild(svgText(cx + 11, cy + 4, c.iso3, "bar-label"));
+      });
+      var title = document.createElementNS(NS, "title");
+      title.textContent = c.country + " (" + c.iso3 + "): completion " +
+        fmt(c.predicted_completion, 1) + "%, gov. spending " +
+        fmt(ind(c, "gov_exp_pct_gov_exp").value, 2) + "% of gov. expenditure";
+      dot.appendChild(title);
+      svg.appendChild(dot);
+      // Labels only for the selected country and the two focus countries;
+      // the rest are dots with a hover title, so labels never collide.
+      // Alternate above and below the dot so neighbours do not overlap.
+      if (sel || c.is_focus) {
+        var above = idx % 2 === 0;
+        svg.appendChild(svgText(cx + 11, above ? cy - 8 : cy + 16, c.iso3, "bar-label"));
+      }
     });
     host.appendChild(svg);
   }
@@ -218,7 +236,7 @@
     var completionValue;
     if (isNum(c.actual_completion)) {
       completionValue = fmt(c.actual_completion, 2) + "%";
-      completionSub = "Actual, " + (c.latest_year || "latest year") + ". Predicted: " + fmt(c.predicted_completion, 2) + "% (estimate)";
+      completionSub = "Actual, " + (c.latest_year || "latest year");
     } else {
       completionValue = fmt(c.predicted_completion, 2) + "%";
       completionSub = "Predicted (estimate). No actual value reported. " + (c.prediction_note || "");
@@ -253,13 +271,16 @@
     el("data-status").textContent = "Source: World Bank API, retrieved " +
       (state.data.retrieval_date || "28 Nov 2026") + ". Data loaded from: " + state.source + ".";
 
-    // Indicators table
+    // Indicators table. The GDP row carries a footnote marker for Nigeria,
+    // whose 2024 value is a post-devaluation outlier.
     var rows = INDICATOR_LABELS.map(function (pair) {
       var o = ind(c, pair[0]);
-      return "<tr><td>" + esc(pair[1]) + "</td><td>" + (o ? esc(fmt(o.value, 2) + (INDICATOR_UNITS[pair[0]] || "")) : "No data") +
+      var marker = (pair[0] === "gdp_per_capita_usd" && c.iso3 === "NGA") ? " *" : "";
+      return "<tr><td>" + esc(pair[1]) + "</td><td>" + (o ? esc(fmt(o.value, 2) + (INDICATOR_UNITS[pair[0]] || "") + marker) : "No data") +
         "</td><td>" + (o ? esc(String(o.year)) : "-") + "</td></tr>";
     }).join("");
     document.querySelector("#indicators-table tbody").innerHTML = rows;
+    el("gdp-footnote").hidden = c.iso3 !== "NGA";
 
     // Recommendations
     var recs = c.recommendations || [];
@@ -292,12 +313,15 @@
     var m = state.data.model || {};
     var stats = [
       ["Algorithm", m.algorithm || "No data"],
-      ["Target", m.target || "No data"],
+      ["Target", "completion, lower secondary (%)"],
       ["Train R2", isNum(m.train_r2) ? fmt(m.train_r2, 3) : "No data"],
-      ["Test R2", isNum(m.test_r2) ? fmt(m.test_r2, 3) : "No data"],
+      ["Test R2 (random split)", isNum(m.test_r2) ? fmt(m.test_r2, 3) : "No data"],
       ["Test MAE", isNum(m.test_mae) ? fmt(m.test_mae, 2) : "No data"],
       ["Test RMSE", isNum(m.test_rmse) ? fmt(m.test_rmse, 2) : "No data"],
       ["CV R2 (mean +/- std)", (isNum(m.cv_r2_mean) ? fmt(m.cv_r2_mean, 3) : "No data") + " +/- " + (isNum(m.cv_r2_std) ? fmt(m.cv_r2_std, 3) : "No data")],
+      ["Out-of-time R2 (2021-2024)", isNum(m.time_split_test_r2) ? fmt(m.time_split_test_r2, 3) : "No data"],
+      ["Out-of-time MAE", isNum(m.time_split_test_mae) ? fmt(m.time_split_test_mae, 2) : "No data"],
+      ["Out-of-time RMSE", isNum(m.time_split_test_rmse) ? fmt(m.time_split_test_rmse, 2) : "No data"],
       ["Train size", isNum(m.n_train) ? fmtInt(m.n_train) : "No data"],
       ["Test size", isNum(m.n_test) ? fmtInt(m.n_test) : "No data"]
     ];
@@ -320,7 +344,10 @@
     state.data = data;
     state.source = source;
     el("sample-banner").hidden = !isSample(data);
-    var countries = (data.countries || []).slice();
+    // SSF is a regional benchmark, not a country: it is not selectable.
+    var countries = (data.countries || []).filter(function (c) {
+      return c.iso3 !== "SSF";
+    });
     var FOCUS_ORDER = ["NGA", "GHA"];
     countries.sort(function (a, b) {
       if (a.is_focus !== b.is_focus) return a.is_focus ? -1 : 1;
