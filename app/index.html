@@ -3,25 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LearnLoop Dashboard</title>
+  <meta name="description" content="LearnLoop: an AI learning resource optimizer for schools in Sub-Saharan Africa. Team 343, 10Alytics Global Hackathon 2026.">
+  <title>LearnLoop Dashboard - Team 343</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314532d'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Arial'%3EL%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>LearnLoop</h1>
-    <p>AI learning resource optimizer for schools in Sub-Saharan Africa. Team 343, 10Alytics Global Hackathon 2026.</p>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <p class="eyebrow">10Alytics Global Hackathon 2026 - Team 343</p>
+        <h1>LearnLoop</h1>
+        <p class="tagline">An AI learning resource optimizer for schools in Sub-Saharan Africa. Spend smarter, reach every learner.</p>
+      </div>
+      <div class="header-badges">
+        <span class="badge badge-sdg">SDG 12: Responsible Consumption and Production</span>
+        <span class="badge">Track: Education</span>
+        <span class="badge">Focus: Nigeria and Ghana</span>
+      </div>
+    </div>
   </header>
-  <main>
-    <p>Dashboard placeholder: the dashboard views will be built here by the dashboard track.</p>
-    <section id="overview">
-      <h2>Overview</h2>
-      <p>TODO: Add the overview view once the data schema is agreed.</p>
+
+  <div id="sample-banner" class="wrap banner" hidden>
+    <strong>SAMPLE DATA.</strong>
+    <span>This dashboard is showing placeholder data, not final model output. Indicator values for Nigeria and Ghana are real World Bank values from the project data summary; predicted completion, risk and efficiency scores, model metrics and impact figures are placeholders until the real model file is ready.</span>
+  </div>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Country selection">
+      <label for="country-select"><strong>Country</strong></label>
+      <select id="country-select"></select>
+      <p id="country-note" class="muted"></p>
+      <p id="data-status" class="muted"></p>
     </section>
-    <section id="recommendations">
-      <h2>Recommendations</h2>
-      <p>TODO: Add the recommendations view once the model exists.</p>
+
+    <section aria-labelledby="kpi-heading">
+      <h2 id="kpi-heading">Key indicators: <span id="kpi-country-name">-</span></h2>
+      <div id="kpi-grid" class="kpi-grid"></div>
+    </section>
+
+    <section aria-labelledby="charts-heading">
+      <h2 id="charts-heading">How countries compare</h2>
+      <div class="chart-grid">
+        <article class="card">
+          <h3>Predicted lower secondary completion, ranked</h3>
+          <p class="muted">Predicted completion rate (%) for every country in the data. The selected country is highlighted.</p>
+          <div id="chart-ranking" class="chart" role="img" aria-label="Bar chart ranking countries by predicted completion"></div>
+        </article>
+        <article class="card">
+          <h3>Completion vs government spending share</h3>
+          <p class="muted">Each dot is a country. Horizontal axis: government education spending as % of government expenditure. Vertical axis: predicted lower secondary completion (%).</p>
+          <div id="chart-scatter" class="chart" role="img" aria-label="Scatter chart of completion against government spending share"></div>
+        </article>
+        <article class="card chart-wide">
+          <h3><span id="compare-title-country">Selected country</span> vs Sub-Saharan Africa benchmark</h3>
+          <p class="muted">Latest available values. Benchmark: Sub-Saharan Africa aggregate from the World Bank API.</p>
+          <div id="chart-compare" class="chart" role="img" aria-label="Comparison bars for the selected country against the Sub-Saharan Africa benchmark"></div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="indicators-heading">
+      <h2 id="indicators-heading">All indicators: <span id="indicators-country-name">-</span></h2>
+      <p class="muted">Latest available value and its year, exactly as returned by the World Bank API. Missing means the API returned no value for 2010 to 2024.</p>
+      <div class="table-wrap">
+        <table id="indicators-table">
+          <thead>
+            <tr><th scope="col">Indicator</th><th scope="col">Value</th><th scope="col">Year</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="card" aria-labelledby="recs-heading">
+        <h2 id="recs-heading">Reallocation recommendations</h2>
+        <p class="muted">Actions for <span class="rec-country">-</span>, each with its evidence basis and expected effect.</p>
+        <ol id="rec-list" class="rec-list"></ol>
+      </section>
+
+      <section class="card" aria-labelledby="impact-heading">
+        <h2 id="impact-heading">Estimated impact</h2>
+        <p class="muted">All figures below are <strong>ESTIMATES</strong>, not measured results.</p>
+        <dl id="impact-list" class="impact-list"></dl>
+        <p id="impact-note" class="muted"></p>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="model-heading">
+      <h2 id="model-heading">Model</h2>
+      <div id="model-panel"></div>
+      <h3>Method</h3>
+      <p id="method-text"></p>
+      <h3>Assumptions</h3>
+      <ul id="assumptions-list"></ul>
+      <h3>Limitations</h3>
+      <ul id="limitations-list"></ul>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Data sources:</strong> World Bank API (World Development Indicators, education series compiled from UNESCO Institute for Statistics data), retrieved 28 Nov 2026. No data was estimated or filled in the source panel; model predictions are estimates and are labelled as such where the model note says so.</p>
+      <p><strong>Method summary:</strong> <span id="footer-method"></span></p>
+      <p>Project: <a href="https://github.com/dunoil/learnloop">github.com/dunoil/learnloop</a> - Team 343, 10Alytics Global Hackathon 2026, Track Education, SDG 12 Responsible Consumption and Production.</p>
+      <p id="footer-generated" class="muted"></p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
