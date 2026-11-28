@@ -28,7 +28,12 @@
     "test_mae": 4.2426,
     "test_rmse": 6.5044,
     "cv_r2_mean": 0.8823,
-    "cv_r2_std": 0.0986
+    "cv_r2_std": 0.0986,
+    "time_split_test_r2": 0.7864,
+    "time_split_test_mae": 8.52,
+    "time_split_test_rmse": 11.07,
+    "time_split_n_test": 29,
+    "time_split_test_years": "2021 to 2024"
   },
   "countries": [
     {
@@ -209,6 +214,12 @@
           "action": "Run a reallocation audit first: move idle stock to shortage classrooms and pause duplicate purchases until the audit closes.",
           "basis": "Government education spending 2.91 (latest 2022) vs SSA median 3.42 percent of GDP",
           "expected_effect": "The existing budget covers more learners because idle stock is used before new spending."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the primary completion rate that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Primary completion rate 97.50 (latest 2024) vs SSA median 73.75 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -326,6 +337,12 @@
           "action": "Circulate shared reading materials for youth literacy programmes, prioritising the districts with the lowest rates.",
           "basis": "Youth literacy rate 71.25 (latest 2022) vs SSA median 86.11 percent",
           "expected_effect": "More young people practise reading with materials that already exist."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the primary enrolment, gross that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Primary enrolment, gross 108.04 (latest 2022) vs SSA median 99.61 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -419,6 +436,12 @@
           "action": "Circulate shared reading materials for youth literacy programmes, prioritising the districts with the lowest rates.",
           "basis": "Youth literacy rate 66.84 (latest 2021) vs SSA median 86.11 percent",
           "expected_effect": "More young people practise reading with materials that already exist."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the trained primary teachers that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Trained primary teachers 100.00 (latest 2024) vs SSA median 81.02 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -542,6 +565,12 @@
           "action": "Circulate shared reading materials for youth literacy programmes, prioritising the districts with the lowest rates.",
           "basis": "Youth literacy rate 84.69 (latest 2022) vs SSA median 86.11 percent",
           "expected_effect": "More young people practise reading with materials that already exist."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the trained primary teachers that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Trained primary teachers 95.00 (latest 2014) vs SSA median 81.02 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -615,6 +644,12 @@
           "action": "Direct reused and shared learning materials to outreach for out-of-school primary-age children, starting with the communities with the highest rates.",
           "basis": "Children out of school, primary 32.90 (latest 2022) vs SSA median 11.11 percent",
           "expected_effect": "Returning learners arrive to classrooms that already have materials waiting, so re-enrolment turns into attendance."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the primary completion rate that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Primary completion rate 102.20 (latest 2016) vs SSA median 73.75 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -714,6 +749,12 @@
           "action": "Audit the lowest efficiency spending lines and shift funds toward shared and reused materials with the best completion return.",
           "basis": "Efficiency score 17.1 on a 0 to 100 scale, below the 30 point audit threshold",
           "expected_effect": "Each unit of spending supports more completion, measured by a rising efficiency score."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the primary enrolment, gross that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Primary enrolment, gross 149.57 (latest 2024) vs SSA median 99.61 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -918,6 +959,12 @@
           "action": "Audit the lowest efficiency spending lines and shift funds toward shared and reused materials with the best completion return.",
           "basis": "Efficiency score 26.9 on a 0 to 100 scale, below the 30 point audit threshold",
           "expected_effect": "Each unit of spending supports more completion, measured by a rising efficiency score."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the primary completion rate that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Primary completion rate 91.22 (latest 2024) vs SSA median 73.75 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -1025,6 +1072,12 @@
           "action": "Audit the lowest efficiency spending lines and shift funds toward shared and reused materials with the best completion return.",
           "basis": "Efficiency score 18.9 on a 0 to 100 scale, below the 30 point audit threshold",
           "expected_effect": "Each unit of spending supports more completion, measured by a rising efficiency score."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the trained primary teachers that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Trained primary teachers 99.20 (latest 2016) vs SSA median 81.02 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -1120,6 +1173,12 @@
           "action": "Circulate shared reading materials for youth literacy programmes, prioritising the districts with the lowest rates.",
           "basis": "Youth literacy rate 85.15 (latest 2024) vs SSA median 86.11 percent",
           "expected_effect": "More young people practise reading with materials that already exist."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the primary enrolment, gross that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Primary enrolment, gross 106.17 (latest 2017) vs SSA median 99.61 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -1197,6 +1256,12 @@
           "action": "Audit the lowest efficiency spending lines and shift funds toward shared and reused materials with the best completion return.",
           "basis": "Efficiency score 28.6 on a 0 to 100 scale, below the 30 point audit threshold",
           "expected_effect": "Each unit of spending supports more completion, measured by a rising efficiency score."
+        },
+        {
+          "area": "Maintain what works",
+          "action": "Protect the primary completion rate that is already above the regional median: keep the current allocation and share the practice with districts that sit below the median, instead of spending new money on it.",
+          "basis": "Primary completion rate 95.33 (latest 2023) vs SSA median 73.75 percent",
+          "expected_effect": "The strength stays funded and its practice spreads without new purchases."
         }
       ],
       "impact": {
@@ -1308,9 +1373,14 @@
   "regional": {
     "ssf_completion_latest": 44.36,
     "ssf_year": 2023,
-    "ssf_gov_exp_pct_gdp": 3.26
+    "ssf_gov_exp_pct_gdp": 3.26,
+    "ssf_gov_exp_pct_gdp_year": 2023,
+    "ssf_enrollment_primary_gross": 97.1,
+    "ssf_enrollment_primary_gross_year": 2024,
+    "ssf_enrollment_secondary_gross": 45.91,
+    "ssf_enrollment_secondary_gross_year": 2024
   },
-  "method": "Source: World Bank World Development Indicators (education series compiled from UNESCO Institute for Statistics), retrieved 28 Nov 2026, 13 countries x years 2010 to 2024; see data/SOURCES.md. Model: RandomForestRegressor trained on 84 rows and tested on 22 rows (random split, random_state 42), target lower secondary completion rate; SSF aggregate excluded from training and kept as a benchmark. Features with over 60 percent missing were dropped; remaining features were median imputed inside the pipeline. Predictions use a composite row of the latest available value of each feature per country; where a measured completion exists for the latest year it is reported instead of a model estimate. Efficiency score: 100 times (ln(predicted completion / gov education spending pct of GDP) minus ln(min ratio)) divided by (ln(max ratio) minus ln(min ratio)), ratios over the 12 countries. Risk score: 100 minus predicted completion; bands High 55 or above, Medium 35 to below 55, Low below 35. Recommendations are rule based: a rule fires when a country's latest indicator value sits on the weak side of the SSA median of latest values across the 12 countries. Impact figures for Nigeria and Ghana are scenario ESTIMATES from stated assumptions, not measured results. Nigeria: no measured completion after 2010, one training row (2010) only, so its prediction is an out-of-sample extrapolation.",
+  "method": "Source: World Bank World Development Indicators (education series compiled from UNESCO Institute for Statistics), retrieved 28 Nov 2026, 13 countries x years 2010 to 2024; see data/SOURCES.md. Model: RandomForestRegressor trained on 84 rows and tested on 22 rows (random split, random_state 42), target lower secondary completion rate; SSF aggregate excluded from training and kept as a benchmark. Features with over 60 percent missing were dropped; remaining features were median imputed inside the pipeline. Predictions use a composite row of the latest available value of each feature per country; where a measured completion exists for the latest year it is reported instead of a model estimate. Efficiency score: 100 times (ln(predicted completion / gov education spending pct of GDP) minus ln(min ratio)) divided by (ln(max ratio) minus ln(min ratio)), ratios over the 12 countries. Risk score: 100 minus predicted completion; bands High 55 or above, Medium 35 to below 55, Low below 35. Recommendations are rule based: a rule fires when a country's latest indicator value sits on the weak side of the SSA median of latest values across the 12 countries. Impact figures for Nigeria and Ghana are scenario ESTIMATES from stated assumptions, not measured results. Nigeria: no measured completion after 2010, one training row (2010) only, so its prediction is an out-of-sample extrapolation. Out-of-time check: the same pipeline trained on years up to 2020 and tested on 2021 to 2024 scores test R2 0.786, MAE 8.52, RMSE 11.07 on 29 rows. The 0.896 test R2 is the random-split figure, where rows from the same country in adjacent years sit on both sides of the split.",
   "assumptions": [
     "Impact scenario: 10 percent of government education spending goes to learning materials (assumption, not a published figure).",
     "Impact scenario: 10 percent of that learning materials spending is avoidable through reuse, sharing, and repair (assumption).",

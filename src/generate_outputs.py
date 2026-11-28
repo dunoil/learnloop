@@ -1,8 +1,10 @@
 """Generate app/data/model_outputs.json for the LearnLoop dashboard.
 
 Team 343, 10Alytics Global Hackathon 2026. Product: LearnLoop, an AI learning
-resource optimizer for schools in Sub-Saharan Africa (focus Nigeria and Ghana),
-Track Education under SDG 12.
+resource optimizer for country, ministry, and NGO planners in Sub-Saharan
+Africa (focus Nigeria and Ghana), Track Education under SDG 12. The planner
+picks a country and gets reallocation recommendations from the national
+panel; school-level intake is the next step, not part of this build.
 
 This script loads the trained model from model/learnloop_model.joblib and the
 wide panel from data/processed/education_indicators_wide.csv, then builds the
@@ -69,9 +71,8 @@ Impact estimates (Nigeria and Ghana only, clearly labelled ESTIMATES):
     These are scenario estimates from stated assumptions, not measured
     results. No impact is estimated for other countries.
 
-Run from the repository root:
-    PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages \
-        python3 src/generate_outputs.py
+Run from the repository root (dependencies installed in your environment):
+    python3 src/generate_outputs.py
 """
 
 import json
@@ -340,6 +341,34 @@ def build_recommendations(values, medians, efficiency_score, is_ssf):
             "exist.",
         )
 
+    # One "maintain" recommendation per country: name the strongest
+    # indicator versus the SSA median, so a strong country still gets a
+    # useful action instead of a near-empty panel.
+    strengths = []
+    for key, label, unit in [
+        ("trained_teachers_primary", "Trained primary teachers", " percent"),
+        ("completion_primary", "Primary completion rate", " percent"),
+        ("literacy_youth", "Youth literacy rate", " percent"),
+        ("enrollment_primary_gross", "Primary enrolment, gross", " percent"),
+    ]:
+        v = val.get(key)
+        med = medians.get(key)
+        if v is not None and med and med > 0 and v > med:
+            strengths.append((v / med, key, label, unit, v, med))
+    if strengths:
+        strengths.sort(key=lambda s: s[0], reverse=True)
+        _, key, label, unit, v, med = strengths[0]
+        add(
+            "Maintain what works",
+            "Protect the " + label.lower() + " that is already above the "
+            "regional median: keep the current allocation and share the "
+            "practice with districts that sit below the median, instead "
+            "of spending new money on it.",
+            basis_text(label, v, yr[key], med) + unit,
+            "The strength stays funded and its practice spreads without "
+            "new purchases.",
+        )
+
     if not recs:
         completion = val.get("completion_primary")
         basis = (
@@ -562,6 +591,21 @@ def main():
     ssf_gov, ssf_gov_year = latest_by_column(
         ssf_group, "gov_exp_education_pct_gdp"
     )
+    ssf_enr_p, ssf_enr_p_year = latest_by_column(
+        ssf_group, "enroll_primary_gross"
+    )
+    ssf_enr_s, ssf_enr_s_year = latest_by_column(
+        ssf_group, "enroll_secondary_gross"
+    )
+
+    # Out-of-time evaluation, reported honestly next to the random-split
+    # figure. Written by src/time_split_eval.py; the shipped model is
+    # unchanged by it.
+    time_split = None
+    ts_path = ROOT / "model" / "time_split_metrics.json"
+    if ts_path.exists():
+        with open(ts_path, encoding="utf-8") as handle:
+            time_split = json.load(handle)
 
     method = (
         "Source: World Bank World Development Indicators (education series "
@@ -589,6 +633,17 @@ def main():
         "after 2010, one training row (2010) only, so its prediction is an "
         "out-of-sample extrapolation."
     )
+    if time_split:
+        method += (
+            " Out-of-time check: the same pipeline trained on years up to "
+            "2020 and tested on 2021 to 2024 scores test R2 "
+            + f"{time_split['test_r2']:.3f}, MAE "
+            + f"{time_split['test_mae']:.2f}, RMSE "
+            + f"{time_split['test_rmse']:.2f} on "
+            + f"{time_split['n_test']} rows. The 0.896 test R2 is the "
+            "random-split figure, where rows from the same country in "
+            "adjacent years sit on both sides of the split."
+        )
 
     assumptions = [
         "Impact scenario: 10 percent of government education spending goes "
@@ -649,12 +704,32 @@ def main():
             "test_rmse": round(metrics["test_rmse"], 4),
             "cv_r2_mean": round(metrics["cv_r2_mean"], 4),
             "cv_r2_std": round(metrics["cv_r2_std"], 4),
+            "time_split_test_r2": (
+                round(time_split["test_r2"], 4) if time_split else None
+            ),
+            "time_split_test_mae": (
+                round(time_split["test_mae"], 2) if time_split else None
+            ),
+            "time_split_test_rmse": (
+                round(time_split["test_rmse"], 2) if time_split else None
+            ),
+            "time_split_n_test": (
+                time_split["n_test"] if time_split else None
+            ),
+            "time_split_test_years": (
+                time_split["test_years"] if time_split else None
+            ),
         },
         "countries": countries,
         "regional": {
             "ssf_completion_latest": round(ssf_completion, 2),
             "ssf_year": int(ssf_comp_year),
             "ssf_gov_exp_pct_gdp": round(ssf_gov, 2),
+            "ssf_gov_exp_pct_gdp_year": int(ssf_gov_year),
+            "ssf_enrollment_primary_gross": round(ssf_enr_p, 2),
+            "ssf_enrollment_primary_gross_year": int(ssf_enr_p_year),
+            "ssf_enrollment_secondary_gross": round(ssf_enr_s, 2),
+            "ssf_enrollment_secondary_gross_year": int(ssf_enr_s_year),
         },
         "method": method,
         "assumptions": assumptions,

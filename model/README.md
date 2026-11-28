@@ -48,8 +48,8 @@ Scenario estimates, not measured results. Method and assumptions are stated in `
 From the repository root:
 
 ```bash
-PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages python3 src/train_model.py
-PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages python3 src/generate_outputs.py
+python3 src/train_model.py
+python3 src/generate_outputs.py
 ```
 
-Dependencies: see `requirements.txt`. The `PYTHONPATH` prefix is needed on this VM because `pip install --user` lands in `~/.local/lib/python3.12/site-packages`, which is not on the default `sys.path`.
+Dependencies: see `requirements.txt`. Install them into your environment first; if you installed with `pip install --user` and Python cannot find the packages, add your user site-packages directory to `PYTHONPATH`.

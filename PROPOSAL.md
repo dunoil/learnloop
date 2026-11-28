@@ -31,15 +31,15 @@ Data gaps are stated plainly. Nigeria has no reported secondary net enrolment, n
 
 ## Solution
 
-LearnLoop is an AI learning resource optimizer. It gives a school a clear answer to three questions: what do we have, what do we need, and what should we do next.
+LearnLoop is an AI learning resource optimizer. It gives a country, ministry, or NGO planner a clear answer to three questions: where do learning resources stand, where are they wasted or missing, and what should be reallocated next.
 
 The product has three parts:
 
-1. **Data intake:** a simple way to record resources by type, subject, class, location, condition, and use.
-2. **Model:** an analysis that estimates demand, flags surplus and shortage, and ranks reuse, sharing, repair, and purchase actions.
-3. **Dashboard:** a plain language view for school leaders showing gaps, surplus, and recommended next steps.
+1. **Data:** the published national education panel (World Bank WDI, education series compiled from UNESCO UIS data), 13 countries, years 2010 to 2024, with every value carrying its year.
+2. **Model:** an analysis that predicts lower secondary completion, derives a risk score and an efficiency score, and flags surplus and shortage against the regional median.
+3. **Dashboard:** a plain language view for the planner showing gaps, surplus, and recommended next steps: share, reuse, repair, or buy only what is missing.
 
-LearnLoop does not ask schools to buy new systems or hardware. It works with the records they already keep, and it prioritises using what exists before recommending any purchase.
+School-level intake, where each school records what it has and how often it is used, is the honest next step: it is not part of this build. LearnLoop does not ask planners to buy new systems or hardware. It works with the published data that already exists, and it prioritises using what exists before recommending any purchase.
 
 ## How LearnLoop works
 
@@ -49,21 +49,21 @@ End to end flow, as built:
 2. `src/train_model.py` trains the completion model (RandomForestRegressor, 300 trees, test R2 0.8960) and writes `model/learnloop_model.joblib` and `model/metrics.json`.
 3. `src/generate_outputs.py` derives, for each of the 13 countries and the regional aggregate, a predicted completion rate, a risk score (100 minus predicted completion), an efficiency score (outcome per unit of spending, log scaled against peers), and rule-based reallocation recommendations triggered when a latest indicator sits on the weak side of the SSA median. It writes `app/data/model_outputs.json`, the single source of truth for the dashboard.
 4. The dashboard (`app/`) loads that file and shows, per country, KPI cards, three charts, the recommendation list, the impact estimates, and the model panel with metrics, method, assumptions, and limitations.
-5. A school or district acts on the recommendations (share, reuse, repair, reallocate, buy only what is missing), updates its records, and the next data refresh shows the change in the same views. School-level records are the planned next data layer; the current build works on the published country panel.
+5. A planner acts on the recommendations (share, reuse, repair, reallocate, buy only what is missing), and the next data refresh shows the change in the same views. School-level records are the planned next data layer; the current build works on the published country panel.
 
 ## Model approach
 
-- **Problem framing:** the model predicts the lower secondary completion rate (percent of the relevant age group) for a country-year, from education system indicators. The prediction feeds three transparent derived quantities in the dashboard: an efficiency score (outcome per unit of spending), a risk score (100 minus predicted completion), and rule-based reallocation recommendations tied to observed indicator values versus the SSA median. Recommendations are advisory; school leaders keep the final decision.
+- **Problem framing:** the model predicts the lower secondary completion rate (percent of the relevant age group) for a country-year, from education system indicators. The prediction feeds three transparent derived quantities in the dashboard: an efficiency score (outcome per unit of spending), a risk score (100 minus predicted completion), and rule-based reallocation recommendations tied to observed indicator values versus the SSA median. Recommendations are advisory; the planner keeps the final decision.
 - **Features (14):** year, enrolment primary gross, enrolment secondary gross, out-of-school primary, out-of-school lower secondary, primary completion, primary pupil-teacher ratio, government education spending (% of GDP), government education spending (% of government expenditure), trained teachers primary, trained teachers secondary, adult literacy, youth literacy, GDP per capita (USD). Five features were dropped for missingness above 60 percent (both expenditure per student series, both net enrolment series, secondary pupil-teacher ratio) and the rest are median-imputed inside the pipeline. Headcount columns (pupils, population) are excluded as features because they measure country size, not system performance.
 - **Model type:** RandomForestRegressor (300 trees, `random_state=42`), chosen by test R2 over a Ridge baseline and a GradientBoostingRegressor. Full code: `src/train_model.py`; derivation of scores and recommendations: `src/generate_outputs.py`.
-- **Training and evaluation:** 120 model rows; the SSF aggregate (14 rows) is excluded from training and kept as a benchmark, leaving 106 rows from 12 countries. Random split with `random_state=42`: 84 train, 22 test (stratification is not possible on a continuous target). Measured results: train R2 0.9817, test R2 0.8960, test MAE 4.24 percentage points, test RMSE 6.50 percentage points, 5-fold cross-validated R2 0.8823 +- 0.0986 (train split). Baselines: Ridge test R2 0.7344, GradientBoostingRegressor test R2 0.8925. Top features: secondary gross enrolment 46.6%, GDP per capita 30.2%, primary completion 8.8%. Full metrics: `model/metrics.json`; model card: `model/README.md`; reproducible analysis: `notebooks/02_model_development.ipynb`.
+- **Training and evaluation:** 120 model rows; the SSF aggregate (14 rows) is excluded from training and kept as a benchmark, leaving 106 rows from 12 countries. Random split with `random_state=42`: 84 train, 22 test (stratification is not possible on a continuous target). Measured results: train R2 0.9817, test R2 0.8960, test MAE 4.24 percentage points, test RMSE 6.50 percentage points, 5-fold cross-validated R2 0.8823 +- 0.0986 (train split). Out-of-time check, reported honestly next to the random-split figure: the same pipeline trained on years up to 2020 and tested on 2021 to 2024 scores test R2 0.786, test MAE 8.52, test RMSE 11.07 on 29 rows (see `model/time_split_metrics.json`). The 0.896 figure is the random-split test score, where rows from the same country in adjacent years sit on both sides of the split. Baselines: Ridge test R2 0.7344, GradientBoostingRegressor test R2 0.8925. Top features: secondary gross enrolment 46.6%, GDP per capita 30.2%, primary completion 8.8%. Full metrics: `model/metrics.json`; model card: `model/README.md`; reproducible analysis: `notebooks/02_model_development.ipynb`.
 - **Limits:** Nigeria contributes one training row (2010) only, because its lower secondary completion was never reported after 2010, so any recent-year Nigeria prediction (36.26%, risk 63.74 High) is an out-of-sample extrapolation and is labelled as such. The test set has 22 rows, so test metrics carry wide uncertainty. Several series are stale (Ghana pupil-teacher ratios stop in 2019, Ghana expenditure per student stops in 2014) and are shown with their year. Impact figures for Nigeria and Ghana are scenario estimates from stated assumptions (see `app/data/model_outputs.json`), not measured outcomes.
 
 ## Dashboard
 
 Live at https://dunoil.github.io/learnloop/ (GitHub Pages, free static hosting), and runnable locally by opening `app/index.html` or serving `app/` with any static server. The dashboard is a static HTML, CSS, and JavaScript app with no build step, no backend, and no paid service, so it works on low bandwidth and can be opened from a file.
 
-Who uses it and what each view supports: a school leader or district officer picks a country and sees, on one page, where that system stands and what to do next. The main views are: a country selector (Nigeria and Ghana first as focus countries, then the 10 comparators and the regional benchmark); 10 KPI cards (completion, enrolment, out-of-school, pupil-teacher ratios, spending, risk score and band, efficiency score); three hand-rolled SVG charts (countries ranked by predicted completion, completion versus government spending share, selected country versus the Sub-Saharan Africa benchmark); a recommendations panel (area, action, basis value versus the SSA median, expected effect); an impact panel (money, textbooks, learners, CO2, each labelled ESTIMATE); and a model panel (algorithm, features, train and test metrics, method, assumptions, limitations). Every number on screen comes from `app/data/model_outputs.json`; missing indicators render as "No data" rather than a guessed value, and model predictions are labelled as estimates where they are extrapolations. Data loads over HTTP and falls back to an embedded copy for file access. Source and retrieval date (World Bank API, 28 Nov 2026) are shown in the footer.
+Who uses it and what each view supports: a country, ministry, or NGO planner picks a country and sees, on one page, where that system stands and what to do next. The main views are: a country selector (Nigeria and Ghana first as focus countries, then the 10 comparators; the regional benchmark appears only in the comparison chart); 10 KPI cards (completion, enrolment, out-of-school, pupil-teacher ratios, spending, risk score and band, efficiency score); three hand-rolled SVG charts (countries ranked by lower secondary completion, latest estimate, completion versus government spending share, selected country versus the Sub-Saharan Africa benchmark); a recommendations panel (area, action, basis value versus the SSA median, expected effect); an impact panel (money, textbooks, learners, CO2, each labelled ESTIMATE); and a model panel (algorithm, features, train and test metrics, out-of-time check, method, assumptions, limitations). Every number on screen comes from `app/data/model_outputs.json`; missing indicators render as "No data" rather than a guessed value, and model predictions are labelled as estimates where they are extrapolations. Data loads over HTTP and falls back to an embedded copy for file access. Source and retrieval date (World Bank API, 28 Nov 2026) are shown in the footer.
 
 ## Impact method
 
@@ -73,18 +73,18 @@ Headline impact figures (scenario estimates, not measured outcomes, from `app/da
 
 ## Scalability
 
-- A new school onboards by recording what it already has (resources by type, subject, class, location, condition, use) in the shared schema in `data/processed/`; no new system or hardware purchase is needed, and the dashboard is a static site.
-- The same approach extends from one school to a district by aggregating the same records, and from Nigeria and Ghana to the other countries in the panel, because the model already covers 12 countries plus the regional benchmark on one shared schema, and the dashboard already renders any country in `model_outputs.json`.
+- A new country joins by adding its World Bank WDI rows to the panel in `data/processed/`; no new system or hardware purchase is needed, and the dashboard is a static site. School-level onboarding, where each school records what it has (resources by type, subject, class, location, condition, use), is the next data layer.
+- The same approach extends from Nigeria and Ghana to the other countries in the panel, because the model already covers 12 countries plus the regional benchmark on one shared schema, and the dashboard already renders any country in `model_outputs.json`.
 - What stays free: the dashboard is a static site on GitHub Pages, the model runs on open tooling (Python, pandas, scikit-learn), the data comes from the free World Bank API, and no paid service is required to run the core product.
 - What would need to change for a larger deployment, stated honestly: school-level records would replace the country panel as the modelling grain, which needs a data collection partnership with schools and districts; the Nigeria prediction needs fresh completion data, because the current value is an extrapolation from a single 2010 row; and a pilot with real schools is needed before any impact figure can be called measured rather than estimated.
 
 ## Risks and limits
 
-- **Data quality:** school records may be incomplete or out of date. LearnLoop must show data gaps clearly rather than hide them behind a confident output.
+- **Data quality:** published figures may be incomplete or out of date. LearnLoop must show data gaps clearly rather than hide them behind a confident output.
 - **Data availability:** published figures for the region may be sparse or dated. Where no reliable figure exists, we say so instead of inventing one.
-- **Model limits:** a model trained on limited data will make mistakes. Recommendations are advisory, and school leaders keep the final decision.
+- **Model limits:** a model trained on limited data will make mistakes. Recommendations are advisory, and the planner keeps the final decision.
 - **Adoption:** a dashboard only helps if staff use it. The design must stay simple enough to use with limited time and limited connectivity.
-- **Scope:** LearnLoop optimises the resources a school already has. It does not fix funding gaps, and it does not replace the need for investment in schools.
+- **Scope:** LearnLoop optimises the resources a school system already has. It does not fix funding gaps, and it does not replace the need for investment in schools.
 
 ## Team
 

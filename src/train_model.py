@@ -57,9 +57,8 @@ education system performance, and would let the model key on size instead of
 rates. Year is kept as a feature because completion trends over time are part
 of the signal.
 
-Run from the repository root:
-    PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages \
-        python3 src/train_model.py
+Run from the repository root (dependencies installed in your environment):
+    python3 src/train_model.py
 Outputs: model/learnloop_model.joblib, model/metrics.json,
 model/feature_importance.csv.
 """

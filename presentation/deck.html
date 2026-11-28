@@ -61,7 +61,7 @@
 <section class="slide title-slide">
   <div class="kicker">10Alytics Global Hackathon 2026 | Track: Education | SDG 12</div>
   <h1>LearnLoop</h1>
-  <p style="font-size:26px; margin-top:16px; max-width:1000px;">An AI learning resource optimizer for schools in Sub-Saharan Africa. Use what exists first, share what is idle, and buy only what the evidence shows is missing.</p>
+  <p style="font-size:26px; margin-top:16px; max-width:1000px;">An AI learning resource optimizer for education planners in Sub-Saharan Africa. Use what exists first, share what is idle, and buy only what the evidence shows is missing.</p>
   <p style="margin-top:22px; font-size:19px;">Focus: Nigeria and Ghana &nbsp;|&nbsp; Live dashboard: dunoil.github.io/learnloop</p>
   <div class="names">
     <div>Novia Idawati<span>Team 343</span></div>
@@ -121,13 +121,13 @@
   <div class="kicker">The solution</div>
   <h2>LearnLoop: spend smarter, reach every learner</h2>
   <div class="steps">
-    <div><div class="n">1</div><h3>Record</h3><p>Schools record what resources they have, where they are, and how often they are used.</p></div>
+    <div><div class="n">1</div><h3>Pick</h3><p>A country, ministry, or NGO planner picks a country and sees, on one page, where that system stands.</p></div>
     <div><div class="n">2</div><h3>Predict</h3><p>The model estimates completion risk and efficiency from real education indicators.</p></div>
     <div><div class="n">3</div><h3>Recommend</h3><p>Plain language actions: share, reuse, repair, or buy only what is missing.</p></div>
-    <div><div class="n">4</div><h3>Loop</h3><p>Idle stock moves to shortage classrooms, and the next plan starts from the new picture.</p></div>
+    <div><div class="n">4</div><h3>Loop</h3><p>The planner reallocates idle stock to shortage areas, and the next plan starts from the new picture. School level records are the honest next step, not a feature we claim today.</p></div>
   </div>
   <p style="margin-top:26px; font-size:21px;">The rule is simple and it is the whole product: <b class="accent">use what exists first, share what is idle, buy only what the evidence shows is missing.</b></p>
-  <p style="margin-top:14px;">For Nigeria the dashboard gives six recommendations, starting with shared teacher training materials and a reallocation audit before any new purchase. For Ghana it gives one: protect the budget with the same audit first.</p>
+  <p style="margin-top:14px;">For Nigeria the dashboard gives six recommendations, starting with shared teacher training materials and a reallocation audit before any new purchase. For Ghana it gives two: protect the budget with the same audit first, and maintain what already works.</p>
   <div class="footer"><span>LearnLoop | Team 343 | 10Alytics Global Hackathon 2026</span><span>4 / 10</span></div>
 </section>
 
@@ -153,7 +153,7 @@
       </ul>
     </div>
   </div>
-  <p style="margin-top:20px;">The model predicts lower secondary completion. From that prediction the dashboard derives a risk score (100 minus predicted completion) and an efficiency score (outcome per unit of spending). School leaders keep the final decision: recommendations are advisory.</p>
+  <p style="margin-top:20px;">The model predicts lower secondary completion. From that prediction the dashboard derives a risk score (100 minus predicted completion) and an efficiency score (outcome per unit of spending). The planner keeps the final decision: recommendations are advisory.</p>
   <p class="source">Sources: app/data/model_outputs.json (model method, assumptions, limitations) and data/DATA-SUMMARY.md. Live dashboard: dunoil.github.io/learnloop</p>
   <div class="footer"><span>LearnLoop | Team 343 | 10Alytics Global Hackathon 2026</span><span>5 / 10</span></div>
 </section>
@@ -165,12 +165,13 @@
   <div class="twocol">
     <div>
       <div class="grid3" style="gap:14px;">
-        <div class="card"><div class="bignum">0.896</div><div class="label">Test R2</div></div>
+        <div class="card"><div class="bignum">0.896</div><div class="label">Test R2, random split</div></div>
         <div class="card"><div class="bignum">4.24</div><div class="label">Test MAE, percentage points</div></div>
         <div class="card"><div class="bignum">6.50</div><div class="label">Test RMSE, percentage points</div></div>
       </div>
       <p style="margin-top:16px;">RandomForestRegressor, 300 trees. Train R2 0.982. 5-fold cross-validated R2 0.882. Trained on 84 rows, tested on 22 rows, from 106 rows across 12 countries. The Sub-Saharan Africa aggregate was excluded from training and kept as a benchmark.</p>
       <p style="margin-top:12px;">Top features: secondary gross enrolment 46.6%, GDP per capita 30.2%, primary completion 8.8%. Fourteen features in total; five were dropped for missingness above 60%.</p>
+      <p style="margin-top:12px;"><b>Out-of-time check:</b> the same pipeline trained on years up to 2020 and tested on 2021 to 2024 scores test R2 0.786, MAE 8.52, RMSE 11.07 on 29 rows. The 0.896 above is the random-split test score; rows from the same country in adjacent years sit on both sides of that split, so the out-of-time figure is the honest one to quote.</p>
     </div>
     <div>
       <h3>What it says about our focus countries</h3>
@@ -188,7 +189,7 @@
   <div class="kicker">The dashboard</div>
   <h2>Live and working: Nigeria at a glance</h2>
   <img class="shot" src="app-nigeria-crop.png" alt="LearnLoop dashboard showing Nigeria key indicators">
-  <p style="margin-top:12px;">The live dashboard shows Nigeria predicted completion 36.26%, risk High 64 out of 100, efficiency 100 out of 100, and spending 0.32% of GDP. Switch the picker to Ghana and every panel updates: measured completion 85.11%, risk Low 15 out of 100. Try it at dunoil.github.io/learnloop</p>
+  <p style="margin-top:12px;">The live dashboard shows Nigeria predicted completion 36.26%, risk High 64 out of 100, efficiency 100 out of 100, and spending 0.32% of GDP. Switch the picker to Ghana and every panel updates: measured completion 85.11%, risk Low 15 out of 100. Efficiency 100 means the most completion per unit of spending, not a good outcome: read it with the High risk score. Try it at dunoil.github.io/learnloop</p>
   <div class="footer"><span>LearnLoop | Team 343 | 10Alytics Global Hackathon 2026</span><span>7 / 10</span></div>
 </section>
 

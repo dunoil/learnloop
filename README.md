@@ -2,19 +2,21 @@
 
 **Team 343 | 10Alytics Global Hackathon 2026 | Track: Education | SDG 12: Responsible Consumption and Production**
 
-LearnLoop is an AI learning resource optimizer for schools in Sub-Saharan Africa, with a focus on Nigeria and Ghana. It helps schools use the learning materials they already have more efficiently, so scarce textbooks, devices, and printed resources reach the students and subjects that need them most.
+LearnLoop is an AI learning resource optimizer for education planners in Sub-Saharan Africa, with a focus on Nigeria and Ghana. It helps a country, ministry, or NGO planner see where learning materials are used well and where they are wasted, so scarce textbooks, devices, and printed resources reach the students and subjects that need them most.
 
 ## The problem
 
-Many schools in Sub-Saharan Africa operate with limited learning resources. Textbooks, devices, and printed materials are scarce, unevenly distributed, and often underused in some classrooms while missing in others. Without a clear picture of what is available, what is being used, and where the gaps are, schools cannot plan purchases, sharing, or reuse effectively. The result is waste in some places and shortage in others, and students lose learning time.
+Many school systems in Sub-Saharan Africa operate with limited learning resources. Textbooks, devices, and printed materials are scarce, unevenly distributed, and often underused in some places while missing in others. A planner deciding where to send the next batch of materials has no shared, up to date view of what exists, what is being used, and where the gaps are, so purchasing, sharing, and reuse decisions are made without evidence. The result is waste in some places and shortage in others, and students lose learning time.
 
 ## The solution
 
-LearnLoop combines a simple data model with a clear dashboard:
+LearnLoop combines a real model with a clear dashboard, built on the national education panel:
 
-1. Schools record what resources they have, where they are, and how often they are used.
-2. A model estimates demand and identifies surplus, shortage, and reuse opportunities by subject, class, and school.
-3. A dashboard shows those findings in plain language, with recommended actions such as share, reuse, repair, or buy only what is missing.
+1. The planner picks a country and sees its key indicators, completion risk, and spending efficiency, all drawn from published World Bank WDI data.
+2. The model estimates lower secondary completion and derives a risk score and an efficiency score from the national indicators.
+3. The dashboard gives plain language reallocation recommendations, each with its evidence basis: share, reuse, repair, or buy only what is missing.
+
+School-level intake, where each school records what it has and how often it is used, is the honest next step: it is not part of this build, and the country panel is the data the product runs on today.
 
 The goal is responsible consumption: use what exists first, share what is idle, and buy only what the evidence shows is needed.
 
@@ -51,13 +53,13 @@ LearnLoop sits in the Education track and supports SDG 12, Responsible Consumpti
 
 Run in order: `notebooks/01_data_cleaning_eda.ipynb` (data cleaning and EDA), then `notebooks/02_model_development.ipynb` (model training, metrics, derived scores, impact estimates). Both execute end to end and verify the shipped artifacts.
 
-1. Install dependencies: `pip install --user -r requirements.txt` (on this VM, run Jupyter with `PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages`).
+1. Install dependencies into your environment: `pip install --user -r requirements.txt`, then run Jupyter from the repo root.
 2. From `notebooks/`, run `jupyter nbconvert --to notebook --execute 01_data_cleaning_eda.ipynb --output 01_data_cleaning_eda.ipynb`, then the same for `02_model_development.ipynb`. The notebooks find the repository root automatically, so they also work when opened in Jupyter and run cell by cell.
 3. The notebooks read `data/processed/` and `data/model_dataset.csv` and verify `model/metrics.json` and `app/data/model_outputs.json`.
 
 ## How to train the model
 
-1. Install dependencies: `pip install --user -r requirements.txt` (on this VM, run Python with `PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages` because user-site packages are not on the default `sys.path`).
+1. Install dependencies into your environment: `pip install --user -r requirements.txt`, then run Python from the repo root.
 2. Run `python3 src/train_model.py` from the repository root. It loads `data/model_dataset.csv`, excludes the SSF aggregate from training, trains Ridge, RandomForestRegressor, and GradientBoostingRegressor, picks the best by test R2, and writes `model/learnloop_model.joblib`, `model/metrics.json`, and `model/feature_importance.csv`.
 3. Run `python3 src/generate_outputs.py` to build the dashboard data file `app/data/model_outputs.json` (predictions, efficiency and risk scores, recommendations, and impact estimates for Nigeria and Ghana).
 4. The notebooks in `notebooks/` reproduce the same pipeline and verify the shipped artifacts: run them in order, `01_data_cleaning_eda.ipynb` then `02_model_development.ipynb`.
@@ -74,6 +76,7 @@ Measured from a real run of `src/train_model.py` (see `model/metrics.json` and t
 - Test MAE: 4.24 percentage points
 - Test RMSE: 6.50 percentage points
 - 5-fold cross-validated R2 (train split): 0.8823 +- 0.0986
+- Out-of-time check (same pipeline trained on years up to 2020, tested on 2021 to 2024, 29 rows; see `model/time_split_metrics.json`): test R2 0.786, test MAE 8.52, test RMSE 11.07. The 0.896 test R2 is the random-split figure, where rows from the same country in adjacent years sit on both sides of the split. Model selection in this run used test R2; future runs should select by cross-validation instead.
 - Baselines for comparison: Ridge test R2 0.7344, test MAE 7.11; GradientBoostingRegressor test R2 0.8925, test MAE 4.44.
 - Top features: secondary gross enrolment 46.6%, GDP per capita 30.2%, primary completion 8.8%.
 - Nigeria caveat: Nigeria contributes one training row (2010) only, so its recent-year prediction (36.26% completion, risk 63.74 High) is an out-of-sample extrapolation, labelled as such in `app/data/model_outputs.json`. Ghana's latest prediction (85.11%, risk 14.89 Low) is a measured 2024 value.
@@ -102,7 +105,7 @@ All data sources are listed with their origin, licence, and access date in `data
 
 ## Demo video
 
-`video/LearnLoop-Demo.mp4`: 65.87 seconds, 1280x720, H.264, 3,138,047 bytes. A real screen recording of the live dashboard (local server, real browser window), with voiceover, burned-in captions, and a synthesized music bed. Voiceover script in `video/script.md`, captions in `video/captions.srt`. Measured loudness -14.41 LUFS integrated, true peak -1.73 dB.
+`video/LearnLoop-Demo.mp4`: 66.10 seconds, 1280x720, H.264, 4,285,176 bytes. A real screen recording of the fixed dashboard (page-only capture, no browser chrome or address bar, of the same files served at https://dunoil.github.io/learnloop/; the live URL is shown on screen for the first 6 seconds, because the sandboxed recorder cannot reach external HTTPS), with voiceover, burned-in captions in the lower third, and a synthesized music bed. Voiceover script in `video/script.md`, captions in `video/captions.srt`. Measured loudness -15.32 LUFS integrated, true peak -0.76 dB. Tour: Nigeria KPIs and risk, switch to Ghana, charts, recommendations, switch back to Nigeria for the impact panel, and a closing view.
 
 ## Presentation deck
 

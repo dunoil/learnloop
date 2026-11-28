@@ -1,0 +1,11 @@
+{
+  "model": "RandomForestRegressor",
+  "method": "Out-of-time split: train on country-years up to and including 2020, test on 2021 to 2024. Same pipeline as the shipped model (median imputation inside the pipeline, 300 trees, random_state 42). SSF aggregate excluded.",
+  "train_years": "up to 2020",
+  "test_years": "2021 to 2024",
+  "n_train": 77,
+  "n_test": 29,
+  "test_r2": 0.786442964201188,
+  "test_mae": 8.516973142071222,
+  "test_rmse": 11.070687774139987
+}
