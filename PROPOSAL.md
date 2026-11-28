@@ -47,17 +47,11 @@ Planned flow:
 
 ## Model approach
 
-TODO: Fill in once the model track has chosen the approach and run the first evaluation.
-
-Planned content for this section:
-
-- Problem framing: what the model predicts or ranks, and what counts as a correct output.
-- Features: the inputs used, and why each one is included.
-- Model type: the algorithm or approach chosen, and the reason for choosing it.
-- Training and evaluation: how the data is split, which metric is used, and what baseline it is compared with.
-- Limits: what the model cannot do, and where human judgement stays in charge.
-
-No metrics are reported in this proposal until they are measured from a real training run and recorded in `model/`.
+- **Problem framing:** the model predicts the lower secondary completion rate (percent of the relevant age group) for a country-year, from education system indicators. The prediction feeds three transparent derived quantities in the dashboard: an efficiency score (outcome per unit of spending), a risk score (100 minus predicted completion), and rule-based reallocation recommendations tied to observed indicator values versus the SSA median. Recommendations are advisory; school leaders keep the final decision.
+- **Features (14):** year, enrolment primary gross, enrolment secondary gross, out-of-school primary, out-of-school lower secondary, primary completion, primary pupil-teacher ratio, government education spending (% of GDP), government education spending (% of government expenditure), trained teachers primary, trained teachers secondary, adult literacy, youth literacy, GDP per capita (USD). Five features were dropped for missingness above 60 percent (both expenditure per student series, both net enrolment series, secondary pupil-teacher ratio) and the rest are median-imputed inside the pipeline. Headcount columns (pupils, population) are excluded as features because they measure country size, not system performance.
+- **Model type:** RandomForestRegressor (300 trees, `random_state=42`), chosen by test R2 over a Ridge baseline and a GradientBoostingRegressor. Full code: `src/train_model.py`; derivation of scores and recommendations: `src/generate_outputs.py`.
+- **Training and evaluation:** 120 model rows; the SSF aggregate (14 rows) is excluded from training and kept as a benchmark, leaving 106 rows from 12 countries. Random split with `random_state=42`: 84 train, 22 test (stratification is not possible on a continuous target). Measured results: train R2 0.9817, test R2 0.8960, test MAE 4.24 percentage points, test RMSE 6.50 percentage points, 5-fold cross-validated R2 0.8823 +- 0.0986 (train split). Baselines: Ridge test R2 0.7344, GradientBoostingRegressor test R2 0.8925. Top features: secondary gross enrolment 46.6%, GDP per capita 30.2%, primary completion 8.8%. Full metrics: `model/metrics.json`; model card: `model/README.md`; reproducible analysis: `notebooks/02_model_development.ipynb`.
+- **Limits:** Nigeria contributes one training row (2010) only, because its lower secondary completion was never reported after 2010, so any recent-year Nigeria prediction (36.26%, risk 63.74 High) is an out-of-sample extrapolation and is labelled as such. The test set has 22 rows, so test metrics carry wide uncertainty. Several series are stale (Ghana pupil-teacher ratios stop in 2019, Ghana expenditure per student stops in 2014) and are shown with their year. Impact figures for Nigeria and Ghana are scenario estimates from stated assumptions (see `app/data/model_outputs.json`), not measured outcomes.
 
 ## Dashboard
 

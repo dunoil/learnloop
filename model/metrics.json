@@ -1,0 +1,66 @@
+{
+  "model_name": "LearnLoop completion model",
+  "algorithm": "RandomForestRegressor",
+  "target": "target_completion_lower_secondary",
+  "features": [
+    "year",
+    "enroll_primary_gross",
+    "enroll_secondary_gross",
+    "out_of_school_primary_pct",
+    "out_of_school_lower_secondary_pct",
+    "completion_primary_pct",
+    "pupil_teacher_primary",
+    "gov_exp_education_pct_gdp",
+    "gov_exp_education_pct_gov_exp",
+    "trained_teachers_primary_pct",
+    "trained_teachers_secondary_pct",
+    "literacy_adult_pct",
+    "literacy_youth_pct",
+    "gdp_per_capita_usd"
+  ],
+  "features_dropped_missing_over_60pct": {
+    "exp_per_student_secondary_pct_gdp_pc": 77.5,
+    "enroll_secondary_net": 75.0,
+    "enroll_primary_net": 65.0,
+    "pupil_teacher_secondary": 63.3,
+    "exp_per_student_primary_pct_gdp_pc": 62.5
+  },
+  "n_rows_total": 120,
+  "n_ssf_excluded": 14,
+  "n_train": 84,
+  "n_test": 22,
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_r2": 0.9817495048137144,
+  "test_r2": 0.8959706091372066,
+  "test_mae": 4.242649628183076,
+  "test_rmse": 6.504393232162223,
+  "cv_r2_mean": 0.8822684274916888,
+  "cv_r2_std": 0.09856166814321161,
+  "all_models": {
+    "Ridge": {
+      "train_r2": 0.8466178512985961,
+      "test_r2": 0.7343998696195333,
+      "test_mae": 7.107652464336979,
+      "test_rmse": 10.393047291108086,
+      "cv_r2_mean": 0.6963456169560714,
+      "cv_r2_std": 0.17090892583914766
+    },
+    "RandomForestRegressor": {
+      "train_r2": 0.9817495048137144,
+      "test_r2": 0.8959706091372066,
+      "test_mae": 4.242649628183076,
+      "test_rmse": 6.504393232162223,
+      "cv_r2_mean": 0.8822684274916888,
+      "cv_r2_std": 0.09856166814321161
+    },
+    "GradientBoostingRegressor": {
+      "train_r2": 0.9994811971908187,
+      "test_r2": 0.8925002931774734,
+      "test_mae": 4.4399873704228305,
+      "test_rmse": 6.611993248102693,
+      "cv_r2_mean": 0.8954516785158277,
+      "cv_r2_std": 0.0797140970770232
+    }
+  }
+}

@@ -49,35 +49,34 @@ LearnLoop sits in the Education track and supports SDG 12, Responsible Consumpti
 
 ## How to run the notebook
 
-TODO: Add the exact notebook filename and run order once the analysis notebook exists.
+Run in order: `notebooks/01_data_cleaning_eda.ipynb` (data cleaning and EDA), then `notebooks/02_model_development.ipynb` (model training, metrics, derived scores, impact estimates). Both execute end to end and verify the shipped artifacts.
 
-Planned steps:
-
-1. Create a Python virtual environment and install the dependencies listed in the notebook or in `requirements.txt` once added.
-2. Place the source datasets in `data/raw/` as described in `data/SOURCES.md`.
-3. Open the analysis notebook in `notebooks/` with Jupyter and run the cells in order.
-4. The notebook writes cleaned outputs to `data/processed/`.
+1. Install dependencies: `pip install --user -r requirements.txt` (on this VM, run Jupyter with `PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages`).
+2. From `notebooks/`, run `jupyter nbconvert --to notebook --execute 01_data_cleaning_eda.ipynb --output 01_data_cleaning_eda.ipynb`, then the same for `02_model_development.ipynb`. The notebooks find the repository root automatically, so they also work when opened in Jupyter and run cell by cell.
+3. The notebooks read `data/processed/` and `data/model_dataset.csv` and verify `model/metrics.json` and `app/data/model_outputs.json`.
 
 ## How to train the model
 
-TODO: Add the exact training command, model type, and evaluation results once the model track has chosen and trained the model.
-
-Planned steps:
-
-1. Prepare the processed dataset from `data/processed/`.
-2. Run the training script in `src/` (filename TODO).
-3. Save the trained artifact and the evaluation report in `model/`.
-4. Record the metrics in the model card in `model/` and in the README metrics section below. Do not report metrics until they are measured from a real run.
+1. Install dependencies: `pip install --user -r requirements.txt` (on this VM, run Python with `PYTHONPATH=/home/hatch/.local/lib/python3.12/site-packages` because user-site packages are not on the default `sys.path`).
+2. Run `python3 src/train_model.py` from the repository root. It loads `data/model_dataset.csv`, excludes the SSF aggregate from training, trains Ridge, RandomForestRegressor, and GradientBoostingRegressor, picks the best by test R2, and writes `model/learnloop_model.joblib`, `model/metrics.json`, and `model/feature_importance.csv`.
+3. Run `python3 src/generate_outputs.py` to build the dashboard data file `app/data/model_outputs.json` (predictions, efficiency and risk scores, recommendations, and impact estimates for Nigeria and Ghana).
+4. The notebooks in `notebooks/` reproduce the same pipeline and verify the shipped artifacts: run them in order, `01_data_cleaning_eda.ipynb` then `02_model_development.ipynb`.
 
 ## Model metrics
 
-TODO: Fill in once the model is trained and evaluated. No metrics are reported yet.
+Measured from a real run of `src/train_model.py` (see `model/metrics.json` and the model card in `model/README.md`).
 
-- Model type: TODO
-- Evaluation metric: TODO
-- Score: TODO
-- Baseline for comparison: TODO
-- Test set description: TODO
+- Model type: RandomForestRegressor (300 trees, `random_state=42`), median imputation inside the pipeline; Ridge and GradientBoostingRegressor trained for comparison.
+- Target: lower secondary completion rate, percent (`target_completion_lower_secondary`).
+- Training panel: 106 rows from 12 countries (SSF aggregate excluded, 14 rows); random split `random_state=42`: 84 train, 22 test.
+- Train R2: 0.9817
+- Test R2: 0.8960
+- Test MAE: 4.24 percentage points
+- Test RMSE: 6.50 percentage points
+- 5-fold cross-validated R2 (train split): 0.8823 +- 0.0986
+- Baselines for comparison: Ridge test R2 0.7344, test MAE 7.11; GradientBoostingRegressor test R2 0.8925, test MAE 4.44.
+- Top features: secondary gross enrolment 46.6%, GDP per capita 30.2%, primary completion 8.8%.
+- Nigeria caveat: Nigeria contributes one training row (2010) only, so its recent-year prediction (36.26% completion, risk 63.74 High) is an out-of-sample extrapolation, labelled as such in `app/data/model_outputs.json`. Ghana's latest prediction (85.11%, risk 14.89 Low) is a measured 2024 value.
 
 ## How to open the dashboard locally
 
