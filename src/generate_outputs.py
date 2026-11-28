@@ -345,22 +345,22 @@ def build_recommendations(values, medians, efficiency_score, is_ssf):
     # indicator versus the SSA median, so a strong country still gets a
     # useful action instead of a near-empty panel.
     strengths = []
-    for key, label, unit in [
-        ("trained_teachers_primary", "Trained primary teachers", " percent"),
-        ("completion_primary", "Primary completion rate", " percent"),
-        ("literacy_youth", "Youth literacy rate", " percent"),
-        ("enrollment_primary_gross", "Primary enrolment, gross", " percent"),
+    for key, label, noun, unit in [
+        ("trained_teachers_primary", "Trained primary teachers", "trained primary teacher share", " percent"),
+        ("completion_primary", "Primary completion rate", "primary completion rate", " percent"),
+        ("literacy_youth", "Youth literacy rate", "youth literacy rate", " percent"),
+        ("enrollment_primary_gross", "Primary enrolment, gross", "primary enrolment rate", " percent"),
     ]:
         v = val.get(key)
         med = medians.get(key)
         if v is not None and med and med > 0 and v > med:
-            strengths.append((v / med, key, label, unit, v, med))
+            strengths.append((v / med, key, label, noun, unit, v, med))
     if strengths:
         strengths.sort(key=lambda s: s[0], reverse=True)
-        _, key, label, unit, v, med = strengths[0]
+        _, key, label, noun, unit, v, med = strengths[0]
         add(
             "Maintain what works",
-            "Protect the " + label.lower() + " that is already above the "
+            "Protect the " + noun + " that is already above the "
             "regional median: keep the current allocation and share the "
             "practice with districts that sit below the median, instead "
             "of spending new money on it.",
