@@ -1,0 +1,32 @@
+1
+00:00:01,000 --> 00:00:06,556
+LearnLoop helps schools in Sub-Saharan Africa use the learning materials they already have.
+
+2
+00:00:07,156 --> 00:00:16,933
+In Nigeria, one child in four of primary age was out of school in 2023, while government spending on education was just 0.32 percent of GDP.
+
+3
+00:00:17,533 --> 00:00:21,467
+Our dashboard turns World Bank data into a clear picture for each country.
+
+4
+00:00:22,067 --> 00:00:30,578
+Nigeria shows a predicted completion rate of 36.26 percent, with a High risk score of 64 out of 100.
+
+5
+00:00:31,178 --> 00:00:40,889
+Switch to Ghana, and the picture changes. Measured completion is 85.11 percent in 2024, with a Low risk score of 15.
+
+6
+00:00:41,489 --> 00:00:49,822
+Charts compare every country, and recommendations say exactly what to do: share, reuse, repair, and buy only what is missing.
+
+7
+00:00:50,422 --> 00:00:57,356
+Our scenario estimates 3.1 million textbooks reused in Nigeria, reaching 3.1 million more learners.
+
+8
+00:00:57,956 --> 00:01:01,844
+LearnLoop. Spend smarter, reach every learner.
+

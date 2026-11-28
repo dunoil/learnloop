@@ -80,31 +80,33 @@ Measured from a real run of `src/train_model.py` (see `model/metrics.json` and t
 
 ## How to open the dashboard locally
 
-1. Open `app/index.html` directly in a browser, or serve the `app/` folder with a local static server, for example `python3 -m http.server` from inside `app/`.
+1. Open `app/index.html` directly in a browser, or serve the `app/` folder with a local static server, for example from inside `app/`: `python3 -m http.server 8765`, then open http://localhost:8765/.
 2. The dashboard loads its data from `app/data/`.
-
-TODO: Add the exact local URL and any setup step once the dashboard is built.
 
 ## GitHub Pages deployment
 
-TODO: Add the live Pages URL once deployment is enabled.
+Live dashboard: https://dunoil.github.io/learnloop/ (verified returning HTTP 200 on 28 Nov 2026).
 
-Planned steps:
-
-1. In the GitHub repository, go to Settings, then Pages.
-2. Set the source to deploy from the `main` branch and the `/app` folder, or from the `main` branch root if the dashboard is moved, and save.
-3. Wait for the deployment to finish, then open the Pages URL and check that the dashboard loads.
-4. Record the live URL here: TODO (Pages URL).
+Deployment: in the GitHub repository, Settings, then Pages, source set to deploy from the `main` branch and the `/app` folder.
 
 ## Data sources summary
 
-All data sources are listed with their origin, licence, and access date in `data/SOURCES.md`.
+All data sources are listed with their origin, licence, and access date in `data/SOURCES.md`. Headline figures (World Bank World Development Indicators, retrieved 28 Nov 2026, latest available value per country and indicator; full table in `data/DATA-SUMMARY.md`):
 
-TODO: Add a short summary table here once `data/SOURCES.md` is complete. Figures used in the proposal must come from that file, not from memory.
+| Indicator | Nigeria | Ghana | Sub-Saharan Africa |
+|---|---|---|---|
+| Lower secondary completion | 44.23% (2010) | 85.11% (2024) | 44.36% (2023) |
+| Primary completion | 70.16% (2010) | 97.50% (2024) | 68.91% (2024) |
+| Children out of school, primary | 24.32% (2023) | 4.77% (2024) | No data |
+| Government education spending, % of GDP | 0.32% (2023) | 2.91% (2022) | 3.26% (2023) |
 
 ## Demo video
 
-TODO: Add the demo video link once the video is recorded and uploaded.
+`video/LearnLoop-Demo.mp4`: 65.87 seconds, 1280x720, H.264, 3,138,047 bytes. A real screen recording of the live dashboard (local server, real browser window), with voiceover, burned-in captions, and a synthesized music bed. Voiceover script in `video/script.md`, captions in `video/captions.srt`. Measured loudness -14.41 LUFS integrated, true peak -1.73 dB.
+
+## Presentation deck
+
+`presentation/LearnLoop-Team343-Deck.pdf`: 10 slides, source in `presentation/deck.html`.
 
 ## License
 
@@ -112,6 +114,4 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for the f
 
 ## Team
 
-Team 343, 10Alytics Global Hackathon 2026.
-
-TODO: Add team member names, roles, and contact links once confirmed.
+Team 343, 10Alytics Global Hackathon 2026: Novia Idawati, Metro Smash, Anthony Ngmen-Maalo Dabortah.
