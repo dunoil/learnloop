@@ -311,8 +311,11 @@
 
   function renderModel() {
     var m = state.data.model || {};
+    // Readable display name: the class name has no spaces, so it can only
+    // wrap mid-word ("RandomForestR / egressor"). Same algorithm, same model.
+    var algoDisplay = m.algorithm === "RandomForestRegressor" ? "Random Forest Regressor" : (m.algorithm || "No data");
     var stats = [
-      ["Algorithm", m.algorithm || "No data"],
+      ["Algorithm", algoDisplay],
       ["Target", "completion, lower secondary (%)"],
       ["Train R2", isNum(m.train_r2) ? fmt(m.train_r2, 3) : "No data"],
       ["Test R2 (random split)", isNum(m.test_r2) ? fmt(m.test_r2, 3) : "No data"],
