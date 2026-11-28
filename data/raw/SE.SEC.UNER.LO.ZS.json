@@ -1,0 +1,3132 @@
+[
+  {
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 195,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  },
+  [
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2024",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2023",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2022",
+      "value": 47.1664009094238,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2021",
+      "value": 46.9706115722656,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2020",
+      "value": 46.7196998596191,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2019",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2018",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2017",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2015",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2013",
+      "value": 38.5364685058594,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "BJ",
+        "value": "Benin"
+      },
+      "countryiso3code": "BEN",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2024",
+      "value": 30.8062378874686,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2023",
+      "value": 32.3116835224311,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2022",
+      "value": 47.3221933962677,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2021",
+      "value": 44.0065040079523,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2020",
+      "value": 45.3982480187754,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2019",
+      "value": 46.3493489538943,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2018",
+      "value": 46.5730494865112,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2017",
+      "value": 43.807145739122,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2016",
+      "value": 45.4704224324056,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2015",
+      "value": 82.4621244057023,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2014",
+      "value": 48.9790116103871,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2013",
+      "value": 50.8325536293703,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "CI",
+        "value": "Cote d'Ivoire"
+      },
+      "countryiso3code": "CIV",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2024",
+      "value": 54.7707509010197,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2023",
+      "value": 52.5708862829584,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2022",
+      "value": 51.0717548913052,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2021",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2019",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2018",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2017",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2015",
+      "value": 49.814114537575,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2014",
+      "value": 48.9253098153588,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2012",
+      "value": 42.1075592041016,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2011",
+      "value": 44.1526985168457,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ET",
+        "value": "Ethiopia"
+      },
+      "countryiso3code": "ETH",
+      "date": "2010",
+      "value": 43.7434692382812,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2024",
+      "value": 5.16796016693115,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2023",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2022",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2021",
+      "value": 7.56565999984741,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2020",
+      "value": 12.2922829492842,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2019",
+      "value": 15.1511089652232,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2018",
+      "value": 19.7089704810611,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2017",
+      "value": 16.0173384693426,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2016",
+      "value": 15.4871025286324,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2015",
+      "value": 12.7481203079224,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2014",
+      "value": 16.7282815408011,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2013",
+      "value": 12.6038999557495,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "GH",
+        "value": "Ghana"
+      },
+      "countryiso3code": "GHA",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2024",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2023",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2022",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2021",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2019",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2018",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2017",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2015",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "KE",
+        "value": "Kenya"
+      },
+      "countryiso3code": "KEN",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2024",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2023",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2022",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2021",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2019",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2018",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2017",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2015",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "NG",
+        "value": "Nigeria"
+      },
+      "countryiso3code": "NGA",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2024",
+      "value": 5.84111057614452,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2023",
+      "value": 4.53972835181246,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2022",
+      "value": 4.72500407907676,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2021",
+      "value": 5.24871213860811,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2019",
+      "value": 6.19266911233206,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2018",
+      "value": 10.4770273869261,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2017",
+      "value": 29.3951116969409,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2016",
+      "value": 13.8714157235428,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2015",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "RW",
+        "value": "Rwanda"
+      },
+      "countryiso3code": "RWA",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2024",
+      "value": 63.9022460370516,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2023",
+      "value": 65.3635409852827,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2022",
+      "value": 62.6006827036303,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2021",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2019",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2018",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2017",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2015",
+      "value": 47.7539758443444,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2014",
+      "value": 40.8156324803198,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2013",
+      "value": 46.6883669968369,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2012",
+      "value": 43.9474498597522,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2011",
+      "value": 46.1428924581526,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "SN",
+        "value": "Senegal"
+      },
+      "countryiso3code": "SEN",
+      "date": "2010",
+      "value": 49.6412406309043,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2024",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2023",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2022",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2021",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2019",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2018",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2017",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2015",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZG",
+        "value": "Sub-Saharan Africa"
+      },
+      "countryiso3code": "SSF",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2024",
+      "value": 27.1051521616793,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2023",
+      "value": 27.4478264361354,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2022",
+      "value": 26.2924583569526,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2021",
+      "value": 20.6488921234055,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2020",
+      "value": 17.8125079737695,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2019",
+      "value": 11.7193030652029,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2018",
+      "value": 10.5705744134568,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2017",
+      "value": 22.1848106384277,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2015",
+      "value": 15.9856217023351,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2014",
+      "value": 40.565134389867,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TG",
+        "value": "Togo"
+      },
+      "countryiso3code": "TGO",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2024",
+      "value": 50.9990846543404,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2023",
+      "value": 49.7396818605962,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2022",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2021",
+      "value": 49.8293642447945,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2019",
+      "value": 50.0462781643898,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2018",
+      "value": 51.9399906333216,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2017",
+      "value": 54.3580665858217,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2016",
+      "value": 72.7032089233398,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2015",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2013",
+      "value": 60.5889199609733,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2012",
+      "value": 60.1036108142372,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "TZ",
+        "value": "Tanzania"
+      },
+      "countryiso3code": "TZA",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2024",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2023",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2022",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2021",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2020",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2019",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2018",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2017",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2015",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "UG",
+        "value": "Uganda"
+      },
+      "countryiso3code": "UGA",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2024",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2023",
+      "value": 9.63388997999167,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2022",
+      "value": 3.30041905137483,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2021",
+      "value": 11.1076570261309,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2020",
+      "value": 9.18389214769726,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2019",
+      "value": 7.7412952923927,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2018",
+      "value": 11.3305050596805,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2017",
+      "value": 16.4462045425905,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2016",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2015",
+      "value": 3.73136607719303,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2014",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2013",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2012",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2011",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SE.SEC.UNER.LO.ZS",
+        "value": "Adolescents out of school (% of lower secondary school age)"
+      },
+      "country": {
+        "id": "ZA",
+        "value": "South Africa"
+      },
+      "countryiso3code": "ZAF",
+      "date": "2010",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    }
+  ]
+]

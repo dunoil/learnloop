@@ -25,24 +25,18 @@ yarn-error.log*
 package-lock.json
 .pnpm-store/
 
-# Data: raw large files and local working files
-# Keep small source lists and schemas in git, keep large raw downloads out.
-data/raw/*.csv
+# Data: keep the LearnLoop dataset in git (raw JSON 1.7 MB, processed CSVs under 1 MB total, all within GitHub limits; the submission requires the dataset in the repo). Only ignore bulky binary formats.
 data/raw/*.xlsx
 data/raw/*.xls
-data/raw/*.json
 data/raw/*.parquet
 data/raw/*.zip
 data/raw/*.gz
-data/processed/*.csv
 data/processed/*.parquet
 *.sqlite
 *.sqlite3
 *.db
 
-# Model artifacts (large, regenerated)
-model/*.pkl
-model/*.joblib
+# Model artifacts: the trained LearnLoop model is small (a few MB) and is a required submission deliverable, so it is tracked. Ignore only large deep learning formats.
 model/*.h5
 model/*.pt
 model/*.onnx
