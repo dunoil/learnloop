@@ -40,8 +40,15 @@ LearnLoop sits in the Education track and supports SDG 12, Responsible Consumpti
 ├── src/                    Python source code for data prep and modelling
 ├── app/
 │   ├── index.html          Dashboard entry point
+│   ├── ranking.html        Library rankings demo page
 │   ├── styles.css          Dashboard styles
+│   ├── ranking.css         Rankings page styles
 │   ├── app.js              Dashboard logic
+│   ├── ranking.js          Rankings page rendering
+│   ├── ranking-core.js     Shared ranking scoring engine (also tested in Node)
+│   ├── ranking-data.js     Generated file:// fallback (do not edit by hand)
+│   ├── generate_ranking_data_js.py  Regenerates ranking-data.js
+│   ├── validate_ranking_demo.py     Validates the demo data contract
 │   └── data/               Dashboard data files
 ├── model/                  Trained model artifacts and model card
 ├── docs/                   Supporting documentation
@@ -85,12 +92,31 @@ Measured from a real run of `src/train_model.py` (see `model/metrics.json` and t
 
 1. Open `app/index.html` directly in a browser, or serve the `app/` folder with a local static server, for example from inside `app/`: `python3 -m http.server 8765`, then open http://localhost:8765/.
 2. The dashboard loads its data from `app/data/`.
+3. The library rankings demo lives at `app/ranking.html` (linked from the dashboard nav and callout card); it loads `app/data/ranking_demo.json` with an embedded `ranking-data.js` fallback for `file://` use.
+
+## Library rankings demo
+
+`app/ranking.html` ranks 30 fictional Nigerian institution submissions (10 primary, 10 secondary, 10 tertiary) for funders comparing book and library sponsorship needs. Tabs run Primary, Secondary, Tertiary, Combined, with Combined open by default; ranking defaults to Sponsorship priority (highest need first) and can switch to Library score (strongest first).
+
+Scores come from `app/data/ranking_demo.json` and are computed in `app/ranking-core.js`:
+
+- Library score (0-100, higher is stronger): 35% collection (books per learner against the level benchmark), 25% condition, 20% utilisation, 20% digital.
+- Sponsorship priority (0-100, higher means greater need): 35% textbook gap, 30% collection gap, 20% condition gap, 15% digital gap. Bands: High 71+, Medium 40 to below 71, Low below 40.
+- Benchmarks: primary 0.75, secondary 1.5, tertiary 8.0 books per learner; target utilisation 55%, 50%, 45%. The combined table ranks on these normalized 0-100 scales, never on raw books per learner.
+
+Every record is demo data: fictional names, illustrative figures, aggregate counts only. The page says so in a banner, a data-quality card (self-reported figures can be incomplete, outdated, inflated, or wrong; verify before funding), and a footer disclaimer. Funder routing is documented on the page: TETFund's mandate is tertiary education, while UBEC/SUBEB and LGEA channels serve basic education, so the combined table is a cross-level demo, not a single funding programme.
+
+Verification before changing the demo data:
+
+    python3 app/validate_ranking_demo.py
+    python3 app/generate_ranking_data_js.py
+    node --test tests/ranking-core.test.js tests/ranking-page-smoke.test.js
 
 ## GitHub Pages deployment
 
 Live dashboard: https://dunoil.github.io/learnloop/ (verified returning HTTP 200 on 28 Nov 2026).
 
-Deployment: the live dashboard is published from the `gh-pages` branch of the repo (the app contents at the branch root), at https://dunoil.github.io/learnloop/. The GitHub Pages API only accepts `/` or `/docs` as a source path, so publishing from `main` with source `/app` is not possible; the `gh-pages` branch is the deployment route. Refresh that branch from `app/` whenever the dashboard changes.
+Deployment: the live dashboard is published from the `gh-pages` branch of the repo (the app contents at the branch root), at https://dunoil.github.io/learnloop/. The GitHub Pages API only accepts `/` or `/docs` as a source path, so publishing from `main` with source `/app` is not possible; the `gh-pages` branch is the deployment route. Refresh that branch from `app/` whenever the dashboard changes. The rankings demo ships the same way: `app/ranking.html` is served as `/ranking.html`, with `data/ranking_demo.json` and the `ranking-data.js` fallback alongside it.
 
 ## Data sources summary
 

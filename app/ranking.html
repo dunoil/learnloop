@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LearnLoop library rankings demo: compare illustrative primary, secondary and tertiary institution submissions by library strength and sponsorship priority. Team 343, 10Alytics Global Hackathon 2026.">
+  <title>LearnLoop Library Rankings Demo - Team 343</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314532d'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Arial'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="ranking.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <p class="eyebrow">10Alytics Global Hackathon 2026 - Team 343</p>
+        <h1>LearnLoop</h1>
+        <p class="tagline">Library rankings demo: see which institutions could need book and library support most.</p>
+      </div>
+      <div class="header-badges">
+        <span class="badge badge-demo">Demo data</span>
+        <span class="badge badge-sdg">SDG 12: Responsible Consumption and Production</span>
+        <span class="badge">Track: Education</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Site">
+    <div class="wrap">
+      <a href="index.html">Dashboard</a>
+      <a href="ranking.html" aria-current="page">Library rankings demo</a>
+    </div>
+  </nav>
+
+  <div class="wrap banner" role="note">
+    <strong>DEMO DATA.</strong>
+    <span>Every institution on this page is fictional and every figure is illustrative. Nothing here is a real school record and nothing here should be used for funding decisions.</span>
+  </div>
+
+  <main class="wrap">
+    <section aria-labelledby="ranking-heading">
+      <h2 id="ranking-heading">Institution library rankings</h2>
+      <p class="muted">Thirty illustrative Nigerian institution submissions, ten each for primary, secondary and tertiary. Rank them by sponsorship priority (highest need first) or by library score (strongest first). Scores are normalized 0 to 100 within each level, so raw books per learner are never compared across levels.</p>
+      <div id="ranking-summary" class="kpi-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="ranking-controls" aria-label="Ranking controls">
+      <label for="rank-by"><strong>Rank by</strong></label>
+      <select id="rank-by">
+        <option value="priority">Sponsorship priority (highest need first)</option>
+        <option value="library">Library score (strongest first)</option>
+      </select>
+      <p id="rank-note" class="muted"></p>
+      <p id="data-status" class="muted"></p>
+    </section>
+
+    <section aria-labelledby="tables-heading">
+      <h2 id="tables-heading">Rankings by institution level</h2>
+      <div class="tabs" role="tablist" aria-label="Institution level">
+        <button class="tab" role="tab" id="tab-primary" aria-controls="panel-primary" aria-selected="false">Primary <span class="tab-count"></span></button>
+        <button class="tab" role="tab" id="tab-secondary" aria-controls="panel-secondary" aria-selected="false">Secondary <span class="tab-count"></span></button>
+        <button class="tab" role="tab" id="tab-tertiary" aria-controls="panel-tertiary" aria-selected="false">Tertiary <span class="tab-count"></span></button>
+        <button class="tab" role="tab" id="tab-combined" aria-controls="panel-combined" aria-selected="true">Combined <span class="tab-count"></span></button>
+      </div>
+      <div id="ranking-panels"></div>
+    </section>
+
+    <div class="two-col">
+      <section class="card" aria-labelledby="method-heading">
+        <h2 id="method-heading">How the scores work</h2>
+        <div id="method-content"></div>
+        <p class="muted"><strong>Rank by</strong> switches between <strong>Sponsorship priority</strong> (highest priority score first: where need looks greatest) and <strong>Library score</strong> (highest library score first: where libraries look strongest). The combined table ranks all thirty institutions on the same normalized 0 to 100 scales; it never compares raw books per learner across levels.</p>
+      </section>
+
+      <section class="card" aria-labelledby="quality-heading">
+        <h2 id="quality-heading">Data quality and verification</h2>
+        <p id="quality-caveat"></p>
+        <p><strong>Warning:</strong> self-reported figures can be incomplete, outdated, inflated, or simply wrong. Treat every number on this page as a claim to verify, not a fact. A funding decision would need an independent check of stock, enrolment, condition, and usage first.</p>
+        <h3>Verification levels</h3>
+        <ul id="verification-list"></ul>
+        <h3>Who funds what</h3>
+        <p>TETFund's mandate is tertiary education. Basic education runs through UBEC and SUBEB channels at state level, and through LGEA offices at local level. The combined table on this page is a cross-level demo, not a single funding programme: a funder would act on one level table at a time, through that level's channel.</p>
+        <p><a id="download-json" href="data/ranking_demo.json" download>Download the demo JSON</a></p>
+        <p class="muted" id="submission-note"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Demo data:</strong> <span id="footer-demo"></span></p>
+      <p><strong>Method summary:</strong> <span id="footer-method"></span></p>
+      <p>Project: <a href="https://github.com/dunoil/learnloop">github.com/dunoil/learnloop</a> - Team 343, 10Alytics Global Hackathon 2026, Track Education, SDG 12 Responsible Consumption and Production.</p>
+      <p class="muted" id="footer-generated"></p>
+      <p><a href="index.html">Back to dashboard</a></p>
+    </div>
+  </footer>
+
+  <dialog id="details-dialog" class="details-dialog" aria-labelledby="details-title">
+    <form method="dialog" class="dialog-head">
+      <strong id="details-title">Institution details</strong>
+      <button class="dialog-close" value="close" aria-label="Close details">Close</button>
+    </form>
+    <div id="details-content"></div>
+  </dialog>
+
+  <script src="ranking-data.js"></script>
+  <script src="ranking-core.js"></script>
+  <script src="ranking.js"></script>
+</body>
+</html>
