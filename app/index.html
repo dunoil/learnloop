@@ -24,6 +24,13 @@
     </div>
   </header>
 
+  <nav class="site-nav" aria-label="Site">
+    <div class="wrap">
+      <a href="index.html" aria-current="page">Dashboard</a>
+      <a href="ranking.html">Library rankings demo</a>
+    </div>
+  </nav>
+
   <div id="sample-banner" class="wrap banner" hidden>
     <strong>SAMPLE DATA.</strong>
     <span>This dashboard is showing placeholder data, not final model output. Indicator values for Nigeria and Ghana are real World Bank values from the project data summary; predicted completion, risk and efficiency scores, model metrics and impact figures are placeholders until the real model file is ready.</span>
@@ -35,6 +42,14 @@
       <select id="country-select"></select>
       <p id="country-note" class="muted"></p>
       <p id="data-status" class="muted"></p>
+    </section>
+
+    <section class="callout" aria-labelledby="ranking-callout-heading">
+      <div>
+        <h2 id="ranking-callout-heading">Library rankings demo</h2>
+        <p class="muted">Compare illustrative primary, secondary and tertiary institution submissions by library strength and sponsorship priority. Built for funders such as TETFund that need to see where book and library support could go first.</p>
+      </div>
+      <a class="button-link" href="ranking.html">Open library rankings</a>
     </section>
 
     <section aria-labelledby="kpi-heading">
