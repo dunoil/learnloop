@@ -1,0 +1,153 @@
+/* LearnLoop library rankings demo styles. Reuses the dashboard tokens in styles.css. */
+
+.ranking-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 1.25rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1rem 1.1rem;
+}
+.ranking-controls label { font-size: 1rem; }
+.ranking-controls select {
+  font: inherit;
+  padding: 0.55rem 0.75rem;
+  border: 2px solid var(--green-700);
+  border-radius: 0.5rem;
+  background: #fff;
+  min-width: 18rem;
+}
+.ranking-controls p { flex-basis: 100%; margin: 0; }
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  border-bottom: 2px solid var(--line);
+  margin-bottom: 0.75rem;
+}
+.tab {
+  font: inherit;
+  font-weight: 700;
+  color: var(--green-900);
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+}
+.tab:hover { background: var(--green-50); }
+.tab[aria-selected="true"] {
+  border-bottom-color: var(--green-700);
+  background: var(--green-50);
+}
+.tab-count { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+.tab-panel[hidden] { display: none; }
+
+.ranking-table { min-width: 980px; }
+.ranking-table th.numeric,
+.ranking-table td.numeric { text-align: right; white-space: nowrap; }
+.ranking-rank { font-weight: 700; color: var(--green-900); }
+.institution-cell { min-width: 14rem; }
+.institution-link {
+  font: inherit;
+  font-weight: 700;
+  color: var(--green-700);
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.institution-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.25rem;
+}
+.level-pill, .verify-badge {
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.level-pill { background: var(--green-100); color: var(--green-900); }
+.verify-badge { background: var(--amber-bg); border: 1px solid #f59e0b; color: var(--amber-ink); }
+.verify-badge.verified {
+  background: var(--green-100);
+  border-color: var(--green-700);
+  color: var(--green-900);
+}
+.priority-cell { white-space: nowrap; }
+.score-cell { display: flex; align-items: center; gap: 0.5rem; }
+.score-track {
+  display: inline-block;
+  width: 4.5rem;
+  height: 0.55rem;
+  background: #e5ece7;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.score-fill { display: block; height: 100%; background: var(--green-600); border-radius: 999px; }
+.priority-high .score-fill, tr.priority-high .score-fill { background: #b91c1c; }
+.priority-medium .score-fill { background: #d97706; }
+.action-cell { min-width: 16rem; font-size: 0.92rem; }
+
+.details-dialog {
+  width: min(920px, 92vw);
+  max-height: 88vh;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 0;
+}
+.details-dialog::backdrop { background: rgba(20, 83, 45, 0.45); }
+.dialog-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  background: #fff;
+}
+.dialog-close {
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: var(--green-700);
+  border: 1px solid var(--green-700);
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+}
+.dialog-close:hover { background: var(--green-900); }
+#details-content { padding: 1rem 1.1rem 1.25rem; }
+.dialog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.6rem;
+  margin: 0.75rem 0;
+}
+.dialog-stat {
+  background: var(--green-50);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.7rem;
+}
+.dialog-stat .kpi-label { font-size: 0.8rem; color: var(--muted); margin: 0; }
+.dialog-stat .kpi-value { font-size: 1.05rem; font-weight: 700; color: var(--green-900); margin: 0.1rem 0; }
+.dialog-section { margin-top: 0.9rem; }
+.data-quality-list { margin: 0.4rem 0; padding-left: 1.25rem; }
+
+@media (max-width: 720px) {
+  .ranking-controls select { min-width: 0; width: 100%; }
+  .action-cell { min-width: 12rem; }
+}
