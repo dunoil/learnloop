@@ -52,7 +52,7 @@ test("ranking page renders summary, tables, method, toggle and dialog", async fu
   assert.match(summary, /\$988,500/);
 
   const panels = elements["ranking-panels"].innerHTML;
-  for (const name of ["Sunrise Primary School", "Unity College", "Sahel University"]) {
+  for (const name of ["Fagge Primary School", "Kakuri Secondary School", "Bolori University"]) {
     assert.ok(panels.includes(name), "panels should include " + name);
   }
   assert.ok(panels.includes("Combined table: 30 institutions"), "combined caption");
@@ -73,7 +73,7 @@ test("ranking page renders summary, tables, method, toggle and dialog", async fu
   elements["ranking-panels"]._listeners.click.forEach((fn) =>
     fn({ target: { getAttribute: (k) => (k === "data-institution-id" ? "ter-009" : null) } })
   );
-  assert.equal(elements["details-title"].textContent, "Sahel University");
+  assert.equal(elements["details-title"].textContent, "Bolori University");
   assert.match(elements["details-content"].innerHTML, /Sponsorship priority/);
   assert.match(elements["details-content"].innerHTML, /demo record/);
 });
