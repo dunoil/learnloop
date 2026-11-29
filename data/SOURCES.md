@@ -55,6 +55,36 @@ Raw API responses are stored untouched in data/raw/, one JSON file per indicator
 
 7. All other requested indicators were fetched with the exact codes listed above and no other substitution was needed. Values are reproduced exactly as returned by the API, including nulls. Nulls are kept as empty cells in the CSVs, never filled or interpolated.
 
+## Organizer-provided Education Track dataset (retrieved 29 Nov 2026)
+
+The dashboard Case Study sub-tab links a "Suggested Data Starting
+Points" Datasets folder ("Education Track" on Google Drive,
+https://drive.google.com/drive/folders/1L3UlhsBPt0o7faUrB1yECs5oJ4mCO9LE).
+The four CSVs were downloaded untouched on 29 Nov 2026 and are stored
+in `data/provided/` with a cross-check note in `data/provided/README.md`.
+
+- `basic_edu_share.csv`: 468 rows, 1820-2020, share of population with
+  no formal education and with some formal education.
+- `gender_edu_gap.csv`: 9,228 rows, 1820-2021, tertiary gross
+  enrolment ratio and primary/secondary net enrolment rate, female
+  and male.
+- `learning_adjusted_years.csv`: 637 rows, 2010-2020,
+  Learning-Adjusted Years of School.
+- `out_of_school_children.csv`: 2,580 rows, 1970-2019, out-of-school
+  children, adolescents and youth of primary and secondary school age,
+  male and female (number).
+
+Cross-check results: the provided files carry no completion-rate
+series, so they cannot train or validate the model; the WDI panel
+above remains the training data. They corroborate the findings:
+Learning-Adjusted Years of School, Nigeria 4.25 (2017) to 5.04 (2018,
+2020) against Ghana 5.70 (2017) to 5.96 (2020); a Nigeria gender gap
+in primary net enrolment (female 57-63% vs male 70-78% in the 2000s)
+and tertiary enrolment in 2018 (female 10.13% vs male 14.01%); and
+zero Nigeria rows in the out-of-school headcount file, one more
+Nigeria data gap. No model input, prediction, or impact figure in
+this repository comes from these files.
+
 ## Files
 
 - data/raw/*.json: untouched API responses, one per indicator, plus *_metadata.json per indicator.

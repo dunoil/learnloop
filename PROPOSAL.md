@@ -12,6 +12,8 @@ The problem is not only scarcity. It is also waste and misallocation: buying dup
 
 All figures cited in this proposal come from `data/SOURCES.md`, which lists each source, its origin, its licence, and the date it was accessed. Data source: World Bank World Development Indicators (education series compiled from UNESCO Institute for Statistics data), retrieved 28 Nov 2026. Full table: `data/DATA-SUMMARY.md`.
 
+The organizer-provided Education Track dataset (four CSVs linked from the dashboard Case Study tab, retrieved 29 Nov 2026, stored untouched in `data/provided/`) was cross-checked against the WDI panel. It carries no completion-rate series, so it cannot train or validate the model, and no figure in this proposal comes from it. It corroborates the findings: Learning-Adjusted Years of School, Nigeria 4.25 years (2017) to 5.04 (2020) against Ghana 5.70 to 5.96, the same direction as the completion gap; a real gender gap in Nigeria (primary net enrolment female 57-63% vs male 70-78% in the 2000s); and zero Nigeria rows in the out-of-school headcount file, one more Nigeria data gap.
+
 | Indicator (latest value, with year) | Nigeria | Ghana | Sub-Saharan Africa |
 |---|---|---|---|
 | Lower secondary completion | 44.23% (2010) | 85.11% (2024) | 44.36% (2023) |
