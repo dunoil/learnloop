@@ -81,6 +81,42 @@ Headline impact figures (scenario estimates, not measured outcomes, from `app/da
 - What would need to change for a larger deployment, stated honestly: school-level records would replace the country panel as the modelling grain, which needs a data collection partnership with schools and districts; the Nigeria prediction needs fresh completion data, because the current value is an extrapolation from a single 2010 row; and a pilot with real schools is needed before any impact figure can be called measured rather than estimated.
 - **Who funds the books, by level (Nigeria):** researched by Metro Smash, 28 Nov 2026 (GitHub Issue #3, citing the TETFund Intervention Guidelines 2023 and the TETFund Act 2011). TETFund is a Federal Government intervention agency, not an NGO, and its Library Development Intervention covers public tertiary institutions only (federal and state universities, polytechnics, and Colleges of Education). Primary and secondary schools cannot apply to TETFund directly. For basic education the public funding route is UBEC through SUBEBs and LGEAs, and for senior secondary it is the State Ministry of Education and state agencies, with NGOs, CSR programmes, alumni, and PTAs as additional channels. The old Education Trust Fund (1993) covered all levels; the TETFund Act 2011 refocused the fund on tertiary education, so older ETF references must not be read as evidence that primary or secondary schools can apply today. When the school-level layer is built, its ranking view must be routed to the funder that matches the school's level.
 
+## Roadmap
+
+Nothing in this section is built yet. It is the plan for what comes after the hackathon, in the order the work must happen, because each phase depends on the one before it. The submitted build is the country-level dashboard described above; the roadmap does not change what is submitted.
+
+### Phase 1: Data Foundation
+
+School registration, per-school inventory records (books by subject; condition: good, damaged, lost; computers, tablets, desks, chairs; unused items; loan and transfer history), enrolment counts, and an inventory dashboard. This phase gates everything after it: without real school records, no allocation, forecasting, or impact feature can run on real data. The ranking page shipped with this submission (`app/ranking.html`, 30 fictional Nigerian institutions, clearly labelled demo data) is the prototype of the Phase 2 allocation idea, not a substitute for this phase.
+
+### Phase 2: Intelligent Optimization
+
+Demand forecasting (books, devices, enrolment growth, stock shortages, budget needs for next year); a resource allocation engine that finds surplus schools and shortage schools, matches donors to recipients, computes quantities to move, weighs distance and transport cost, and prioritises the highest-need schools; school mapping on OpenStreetMap (locations, distribution of books and devices, shortage visualisation, efficient distribution routes); logistics optimisation with linear programming (OR-Tools). The model must be retrained on real school data once it exists; the current country-level model is the starting point, not the final engine.
+
+Target behaviour, as a worked example: a planner asks where 5,000 unused maths books across 10 schools should go, and LearnLoop answers with the surplus schools, the shortage schools, the quantities to move, the distribution cost, the priority order, and the estimated saving. If inventory data is missing, the system says so instead of inventing figures.
+
+### Phase 3: Operational Platform
+
+User accounts with role-based access control; a school administrator portal; a government portal; a donor and NGO portal where organisations see schools in need, choose a need type, track aid, and receive delivery proof and impact reports, with transparent use of funds; and an approval workflow. A backend API and a PostgreSQL database arrive in this phase; the submitted build is deliberately a static site with no backend, so it runs on low bandwidth with no paid service.
+
+### Phase 4: AI Intelligence
+
+An AI education assistant that answers planner questions from the data, with controlled data access and a hard rule against inventing figures when inventory data is missing; anomaly detection that flags suspicious inventory reports (self-reported figures can be incomplete, outdated, inflated, or simply wrong) for independent verification before any funding decision; budget optimisation that compares scenarios and explains which option saves most and why; scenario simulation.
+
+### Phase 5: Impact and Expansion
+
+Real impact tracking: books actually redistributed, learners actually reached, money actually saved, devices actually repaired, waste reduced, and CO2 avoided, with measured results, estimates, and projections reported separately and never mixed. Then a pilot with real schools, a performance evaluation, and expansion to other countries.
+
+### If resources are limited: the top three
+
+1. **School inventory database (Phase 1).** Without real records of what exists, the AI cannot know what to distribute.
+2. **AI resource allocation engine (Phase 2).** This is what turns LearnLoop from an analytics dashboard into a tool that moves resources.
+3. **Real-time impact tracking (Phase 5).** This is what proves whether the recommendations actually save money and help students.
+
+### Technical notes for the roadmap
+
+Model selection for future runs should use cross-validation rather than test R2 alone (the submitted run selected by test R2; its 5-fold cross-validated R2 is 0.8823). Temporal and cross-country validation must be repeated on school-level data. Fresh Nigeria completion data is needed before any Nigeria prediction is used as a basis for distribution decisions, because the current Nigeria prediction is an extrapolation from a single 2010 row. Logging and an audit trail arrive with the backend in Phase 3.
+
 ## Risks and limits
 
 - **Data quality:** published figures may be incomplete or out of date. LearnLoop must show data gaps clearly rather than hide them behind a confident output.

@@ -20,6 +20,8 @@ School-level intake, where each school records what it has and how often it is u
 
 The goal is responsible consumption: use what exists first, share what is idle, and buy only what the evidence shows is needed.
 
+What comes next: the five-phase roadmap in `PROPOSAL.md` (Roadmap) takes LearnLoop from this country-level build to school-level inventory, an allocation engine, and measured impact, in that order.
+
 ## SDG 12 and the Education track
 
 LearnLoop sits in the Education track and supports SDG 12, Responsible Consumption and Production, by reducing waste of learning materials and by making resource use more efficient in schools. It also supports learning outcomes, because better allocation means more students get access to the materials they need.
